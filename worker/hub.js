@@ -91,7 +91,7 @@ export class Hub {
   }
 
   async prefs() {
-    return { telegram: true, ...((await this.state.storage.get('prefs')) || {}) };
+    return { telegram: true, crypto: true, ...((await this.state.storage.get('prefs')) || {}) };
   }
 
   async vapid() {
@@ -107,7 +107,10 @@ export class Hub {
 
 const evKey = (n) => `ev:${String(n).padStart(10, '0')}`;
 const subKey = async (endpoint) => `sub:${b64u(await crypto.subtle.digest('SHA-256', enc(endpoint))).slice(0, 32)}`;
-const pickPrefs = (p) => ({ ...(typeof p.telegram === 'boolean' ? { telegram: p.telegram } : {}) });
+const pickPrefs = (p) => ({ ...(typeof p.telegram === 'boolean' ? { telegram: p.telegram } : {}), ...(typeof p.crypto === 'boolean' ? { crypto: p.crypto } : {}) });
+
+// crypto messages (coin scanner, coin research, coin paper wallet) — muted when crypto is switched off in Hood Desk
+export const isCrypto = (kind = '') => /^(coin|digest|catalyst|research|paper)/.test(kind);
 
 // Every event has the same shape whatever sent it
 export function cleanEvent(e = {}) {
@@ -195,6 +198,8 @@ export async function publish(env, event) {
   const r = await hubCall(env, 'add', { event });
   if (!r) return { telegram: true, stored: false };
   const ev = r.event;
+  // crypto switched off: keep it in the inbox history, but no push and no Telegram
+  if (r.prefs?.crypto === false && isCrypto(ev.kind)) return { telegram: false, stored: true, id: r.id, pushed: 0, muted: 'crypto' };
   const short = (ev.html ? ev.body.replace(/<[^>]+>/g, '') : ev.body).replace(/\n{2,}/g, '\n').slice(0, 220);
   const payload = JSON.stringify({ title: ev.title.slice(0, 120), body: short, url: ev.url || `/inbox#e${ev.id}`, tag: ev.tag || `e${ev.id}`, id: ev.id, kind: ev.kind });
   const results = await Promise.allSettled(

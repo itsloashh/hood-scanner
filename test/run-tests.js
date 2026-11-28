@@ -662,6 +662,17 @@ await test('Hood Desk hub: inbox, Web Push (encrypted + VAPID), signed events fr
   assert.deepEqual(titles.slice(0, 2), ['📋 PAPER', '💰 BILLS']);
   assert.equal((await (await api('event', { event: { title: 'x' } })).json()).telegram, false); // GitHub senders learn it too
 
+  // crypto switched off: coin messages are kept but not pushed or sent to Telegram; others still are
+  await api('prefs', { set: { telegram: true, crypto: false } });
+  const pushedBefore = pushes.length;
+  const coin = await (await api('event', { event: { kind: 'coin-buy', title: 'BUY ZONE' } })).json();
+  assert.deepEqual([coin.telegram, coin.muted], [false, 'crypto']);
+  assert.equal(pushes.length, pushedBefore);
+  const fx = await (await api('event', { event: { kind: 'fx', title: 'Gold moved' } })).json();
+  assert.equal(fx.telegram, true);
+  assert.equal(pushes.length, pushedBefore + 1);
+  await api('prefs', { set: { crypto: true } });
+
   // a phone that's gone (410) is forgotten
   globalThis.fetch = async (url) => (String(url).startsWith('https://web.push.apple.com') ? new Response(null, { status: 410 }) : new Response('{}'));
   await api('push', { op: 'test' });
