@@ -1,12 +1,12 @@
 # Robinhood Chain — why coins pumped (3–10x)
-_Generated 2026-11-30 14:23 UTC from 220 coins._
+_Generated 2026-12-01 04:47 UTC from 220 coins._
 
 ## The base rate
-93 times a coin matched our rules — every setup found since research began, 0 new today (21+ days old, $5k–$25M, 50%+ off its high, tight base with lows holding). Charts loaded for 111 of 220 coins.
-- **2 went 3–10x** within 30 days (our target)
+94 times a coin matched our rules — every setup found since research began, 1 new today (21+ days old, $5k–$25M, 50%+ off its high, tight base with lows holding). Charts loaded for 89 of 220 coins.
+- **1 went 3–10x** within 30 days (our target)
 - 3 went past 10x (outliers — listed, not used to learn)
-- 21 never reached 3x
-- Community check: 38 of 44 wallet-checked setups were thrown out (fewer than 15 real buyers, or wash trading).
+- 14 never reached 3x
+- Community check: 39 of 45 wallet-checked setups were thrown out (fewer than 15 real buyers, or wash trading).
 
 **Hit rate on real setups: 13%** (7 wins / 53). Any parameter is only worth adding if coins with it beat this.
 
@@ -72,9 +72,7 @@ Ranked by how much more often they appear in 3–10x winners than in duds:
 - $COLLECT — 27× from $5k (2026-11-04)
 
 ## Thrown out by the community check
-- $RWM (DUD) — only 9 real buyers
-- $RWM (DUD) — only 4 real buyers
-- $RWM (DUD) — only 4 real buyers
+- $GIGATENEV (DUD) — only 3 real buyers
 - $SCALE (DUD) — only 13 real buyers
 - $SCALE (DUD) — only 10 real buyers
 - $SCALE (DUD) — only 6 real buyers
@@ -83,21 +81,18 @@ Ranked by how much more often they appear in 3–10x winners than in duds:
 - $PEPONS (DUD) — only 8 real buyers
 - $HYPERCAT (DUD) — only 7 real buyers
 
-## After a pump: pullback odds (from 179 past pumps)
+## After a pump: pullback odds (from 180 past pumps)
 - **+50–100% day** (55 examples): 84% pulled back 30%+ within a week · typically gave back 99% of the move (middle half: 70–117%) · low came after ~5 day(s) · 35% made a new high within 2 weeks · 38% gave back the whole move
 - **+100–200% day** (24 examples): 83% pulled back 30%+ within a week · typically gave back 101% of the move (middle half: 76–119%) · low came after ~6 day(s) · 33% made a new high within 2 weeks · 54% gave back the whole move
-- **+200+% day** (100 examples): 90% pulled back 30%+ within a week · typically gave back 99% of the move (middle half: 88–100%) · low came after ~5 day(s) · 14% made a new high within 2 weeks · 25% gave back the whole move
+- **+200+% day** (101 examples): 90% pulled back 30%+ within a week · typically gave back 99% of the move (middle half: 88–100%) · low came after ~5 day(s) · 14% made a new high within 2 weeks · 25% gave back the whole move
 
 ## Smart wallets
 No wallet showed up early in multiple real winners yet — the sample grows every day.
 
 ## Notes
-- $DIH: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
-- $🪶: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
+- $HOOD: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
 - $STAG: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
 - $STONKBROKER: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
 - $PEPONS: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
-- $JOLLY: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
-- $mShare: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
 
-_Wallet history: 11 setup(s) checked · history jump worked 23× / failed 0×._
+_Wallet history: 8 setup(s) checked · history jump worked 15× / failed 0×._
