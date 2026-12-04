@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T22:17:55Z",
+ "updated": "2026-12-04T11:21:32Z",
  "error": "scoring failed",
  "stages": {
   "macro": {
@@ -8,27 +8,27 @@
   },
   "universe": {
    "ok": true,
-   "sec": 290
+   "sec": 285
   },
   "prices": {
    "ok": true,
-   "sec": 1454
+   "sec": 51
   },
   "fundamentals": {
    "ok": true,
-   "sec": 24
+   "sec": 22
   },
   "insiders": {
    "ok": true,
-   "sec": 7
+   "sec": 2
   },
   "scores": {
    "ok": false,
-   "sec": 96,
+   "sec": 72,
    "error": "ValueError: math domain error"
   }
  },
- "minutes": 31.3,
+ "minutes": 7.4,
  "providers": {
   "sec_edgar": {
    "name": "SEC EDGAR (submissions, XBRL company facts, Form 4, 13F, 8-K)",
@@ -40,10 +40,10 @@
    "limits": "10 requests/second, must send an identifying User-Agent",
    "licensing": "public domain US government data",
    "status": "degraded",
-   "calls": 1687,
+   "calls": 1703,
    "errors": 61,
-   "last_error": "403 https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/form.20261203.idx <?xml version=\"1.0\" encoding=\"UTF-8\"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>KWZGF9",
-   "checked": "2026-12-03T22:17:55Z"
+   "last_error": "403 https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/form.20261204.idx <?xml version=\"1.0\" encoding=\"UTF-8\"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>9R38R3",
+   "checked": "2026-12-04T11:21:32Z"
   },
   "yahoo": {
    "name": "Yahoo Finance chart API",
@@ -54,11 +54,11 @@
    "freshness": "delayed; daily bars used",
    "limits": "unpublished; throttled to ~3/s",
    "licensing": "personal research use only; not licensed real-time data; may change without notice",
-   "status": "degraded",
-   "calls": 4300,
-   "errors": 118,
+   "status": "down",
+   "calls": 132,
+   "errors": 116,
    "last_error": null,
-   "checked": "2026-12-03T22:17:55Z"
+   "checked": "2026-12-04T11:21:32Z"
   },
   "fred": {
    "name": "FRED (St. Louis Fed)",
@@ -73,7 +73,7 @@
    "calls": 14,
    "errors": 0,
    "last_error": null,
-   "checked": "2026-12-03T22:17:55Z"
+   "checked": "2026-12-04T11:21:32Z"
   },
   "bank_of_canada": {
    "name": "Bank of Canada Valet API",
@@ -88,7 +88,7 @@
    "calls": 1,
    "errors": 0,
    "last_error": null,
-   "checked": "2026-12-03T22:17:55Z"
+   "checked": "2026-12-04T11:21:32Z"
   },
   "openfigi": {
    "name": "OpenFIGI mapping",
@@ -100,7 +100,7 @@
    "limits": "25 requests/min keyless",
    "licensing": "open",
    "status": "not used this run",
-   "checked": "2026-12-03T22:17:55Z"
+   "checked": "2026-12-04T11:21:32Z"
   },
   "google_news": {
    "name": "Google News RSS (discovery only)",
@@ -112,7 +112,7 @@
    "limits": "throttled",
    "licensing": "headlines and links only; articles are not copied",
    "status": "not used this run",
-   "checked": "2026-12-03T22:17:55Z"
+   "checked": "2026-12-04T11:21:32Z"
   },
   "sedar_plus": {
    "name": "SEDAR+ (Canadian filings)",
@@ -159,7 +159,7 @@
    "errors": 0,
    "retries": 0,
    "r429": 0,
-   "seconds": 0.9,
+   "seconds": 1.6,
    "cache_hits": 0,
    "last_error": null,
    "consecutive_fail": 0
@@ -176,12 +176,12 @@
    "consecutive_fail": 0
   },
   "query1.finance.yahoo.com": {
-   "calls": 4300,
-   "ok": 4182,
-   "errors": 118,
+   "calls": 132,
+   "ok": 16,
+   "errors": 116,
    "retries": 0,
    "r429": 0,
-   "seconds": 372.5,
+   "seconds": 9.5,
    "cache_hits": 0,
    "last_error": null,
    "consecutive_fail": 0
@@ -192,29 +192,29 @@
    "errors": 0,
    "retries": 0,
    "r429": 0,
-   "seconds": 3.5,
+   "seconds": 2.2,
    "cache_hits": 0,
    "last_error": null,
    "consecutive_fail": 0
   },
   "www.sec.gov": {
-   "calls": 9,
-   "ok": 5,
+   "calls": 6,
+   "ok": 2,
    "errors": 2,
    "retries": 2,
    "r429": 0,
-   "seconds": 10.2,
-   "cache_hits": 6,
-   "last_error": "403 https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/form.20261203.idx <?xml version=\"1.0\" encoding=\"UTF-8\"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>KWZGF9",
+   "seconds": 2.9,
+   "cache_hits": 8,
+   "last_error": "403 https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/form.20261204.idx <?xml version=\"1.0\" encoding=\"UTF-8\"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>9R38R3",
    "consecutive_fail": 0
   },
   "data.sec.gov": {
-   "calls": 1678,
-   "ok": 1619,
+   "calls": 1697,
+   "ok": 1638,
    "errors": 59,
    "retries": 0,
    "r429": 0,
-   "seconds": 144.0,
+   "seconds": 144.8,
    "cache_hits": 0,
    "last_error": null,
    "consecutive_fail": 0
