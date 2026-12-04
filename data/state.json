@@ -537,10 +537,6 @@
   ],
   "0xb0711574537f61298d43be9cebc05d8c5e6101e9": [
    [
-    1792496766248,
-    908942
-   ],
-   [
     1792504868460,
     908942
    ],
@@ -3477,10 +3473,6 @@
   ],
   "0xa30fa36db767ad9ed3f7a60fc79526fb4d56d344": [
    [
-    1792496766248,
-    14112
-   ],
-   [
     1792504868460,
     14112
    ],
@@ -4815,10 +4807,6 @@
   ],
   "0xaa07a0e9209e16ac99708c3ec70159c6ef3128a3": [
    [
-    1792496766248,
-    15001
-   ],
-   [
     1792518363831,
     15029
    ],
@@ -5520,10 +5508,6 @@
    ]
   ],
   "0xf4c5015bbeaa89cb6c60b0ecafea05351533f4cd": [
-   [
-    1792496766248,
-    1092
-   ],
    [
     1792504868460,
     1093
@@ -14891,10 +14875,10 @@
   }
  ],
  "lastDigest": "2026-10-17",
- "runs": 4568,
+ "runs": 4569,
  "lastRun": {
-  "at": "2026-12-04T11:31:18.143Z",
-  "scanned": 324,
+  "at": "2026-12-04T11:46:17.686Z",
+  "scanned": 325,
   "quickPass": 37,
   "deepPass": 10,
   "buy": 0,
@@ -14912,48 +14896,41 @@
    "almost no sellers (honeypot risk)": 195,
    "liquidity too thin": 183,
    "mcap under min (dead)": 96,
-   "younger than 21d": 85,
+   "younger than 21d": 86,
    "copycat ticker": 37,
-   "already pumping": 16,
+   "already pumping": 17,
    "mcap over max": 10
   },
   "holderData": {
    "blockscout": 0,
    "cached": 0,
-   "estimate": 0,
+   "estimate": 1,
    "none": 0,
-   "holdersJob": 25
+   "holdersJob": 23
   },
   "cacheHits": {
-   "info": 22,
-   "chart": 18
+   "info": 24,
+   "chart": 6
   },
   "ignitionSource": {
    "dexpaprika": 0,
-   "gecko": 5
+   "gecko": 0
   },
   "http": {
    "geckoterminal": {
-    "calls": 37,
-    "sec": 13,
-    "waitSec": 211,
-    "backoffSec": 79,
-    "r429": 10
-   },
-   "dexpaprika": {
-    "calls": 5,
-    "sec": 0,
-    "waitSec": 0,
-    "backoffSec": 0,
-    "r429": 0
+    "calls": 57,
+    "sec": 24,
+    "waitSec": 353,
+    "backoffSec": 114,
+    "r429": 14
    }
   },
   "phases": {
    "discover+lists": 189,
    "paper+wallets": 19,
-   "deepChecks": 28,
+   "deepChecks": 284,
    "pumps": 0,
-   "ignition": 67
+   "ignition": 0
   },
   "scorecard": {
    "buy/quality": {
@@ -15038,24 +15015,20 @@
    }
   },
   "eth": {
-   "price": 1639.5445015685,
-   "h6": -0.11426072738848214,
-   "h24": -0.8625838779243056,
-   "d7": -4.861837165922944,
+   "price": 1634.66,
+   "h6": -0.2982525693025484,
+   "h24": -1.157932289682606,
+   "d7": -4.952786305702849,
    "trend": "flat"
   },
   "httpErrors": {
    "api.geckoterminal.com": {
     "count": 1,
     "last": "HTTP 429"
-   },
-   "api.dexpaprika.com": {
-    "count": 5,
-    "last": "HTTP 402"
    }
   },
-  "outOfTime": false,
-  "seconds": 303,
+  "outOfTime": true,
+  "seconds": 492,
   "blockscout": {
    "key": true,
    "calls": 0
@@ -15064,10 +15037,10 @@
   "knownTickers": 317,
   "catalysts": 0,
   "wallets": {
-   "tracked": 6000,
+   "tracked": 6009,
    "smart": 6,
    "seeded": 0,
-   "tradePulls": 0
+   "tradePulls": 12
   }
  },
  "watchAlerts": {
@@ -15116,187 +15089,187 @@
   "0x12f190a9f9d7d37a250758b26824b97ce941bf54": {
    "pool": "0x68beff3b4270ffbbb78a48d7670648909b9de6736456b0f450fee242e1d10a8b",
    "symbol": "AMZN",
-   "at": 1796383878143
+   "at": 1796384777686
   },
   "0xdf0992e440dd0be65bd8439b609d6d4366bf1cb5": {
    "pool": "0x654e4143e82a5824445ade0824351c2a9acd95a8",
    "symbol": "CRCL",
-   "at": 1796383878143
+   "at": 1796384777686
   },
   "0xc0d6457c16cc70d6790dd43521c899c87ce02f35": {
    "pool": "0x09b8de3ded768478376d98fbbe80d09ae8e6cd3c",
    "symbol": "META",
-   "at": 1796383878143
+   "at": 1796384777686
   },
   "0x2e0847e8910a9732eb3fb1bb4b70a580adad4fe3": {
    "pool": "0x34d0dc122cf9a8eb296fc5e0d3a233625d7d19b7",
    "symbol": "GOOGL",
-   "at": 1796383878143
+   "at": 1796384777686
   },
   "0xb0007d59fe4050a1636c2fa19038973d16481337": {
    "pool": "0x41e8c3ce4c5da156c67a7706b8970fe2341f344a205392c3e9e8da679b62f5ad",
    "symbol": "RYFT",
-   "at": 1796383878143
+   "at": 1796384777686
   },
   "0xd5f3879160bc7c32ebb4dc785f8a4f505888de68": {
    "pool": "0x8493982435e4273028008cd181c84c0d6a548f96792fdb5acddcbb6a8c82d305",
    "symbol": "QQQ",
-   "at": 1796383878143
+   "at": 1796384777686
   },
   "0xc72b96e0e48ecd4dc75e1e45396e26300bc39681": {
    "pool": "0x7fb585f108d921de3b197cf7e26b5aebc96b035fec13f972b868e008ea062394",
    "symbol": "INTC",
-   "at": 1796383878143
+   "at": 1796384777686
   },
   "0x58ffe4a942d3885baa22d7520691f611ef09e7aa": {
    "pool": "0x4c862e5846659b086fe73896bbb9058513417e4e6938a1be93aeb7a768fa5754",
    "symbol": "TSM",
-   "at": 1796383878143
+   "at": 1796384777686
   },
   "0xe93237c50d904957cf27e7b1133b510c669c2e74": {
    "pool": "0x18074ca08154f613c70444ef22793ff1875e9bdc92bab25a5ee0f39107c77258",
    "symbol": "MSFT",
-   "at": 1796383878143
+   "at": 1796384777686
   },
   "0x07ebb29a38fbcb41563817e5e19f2cec619c90d2": {
    "pool": "0x06e308b77bdafd691d179645296ce8c40e33c6af4a879a913efc7eedc402581c",
    "symbol": "BUN",
-   "at": 1796383878143
+   "at": 1796384777686
   },
   "0x96765066f6a040a21eb027167d2315b707c82633": {
    "pool": "0xfbd1b5e73760b59b65c63cf8214bfd96eb4f4870",
    "symbol": "RVH",
-   "at": 1796383878143
+   "at": 1796384777686
   },
   "0x5ab3d4c385b400f3abb49e80de2faf6a88a7b691": {
    "pool": "0x77f0e97f94b742b7c2046efb6675eb9583a31b36316c8b7b070d0d04f11aa7b2",
    "symbol": "FLOCK",
-   "at": 1796383878143
+   "at": 1796384777686
   },
   "0x894e1ec2d74ffe5aef8dc8a9e84686accb964f2a": {
    "pool": "0xb8d9b6b622bb03dd06d95790553f327710a73d85d845a59fa9e652638ca96ae6",
    "symbol": "PLTR",
-   "at": 1796383878143
+   "at": 1796384777686
   },
   "0x45242320dbb855eea8fd36804c6487e10e97fcf9": {
    "pool": "0x237609918f330add285b8bc5f8f2922283d1c4c5",
    "symbol": "TENDIES",
-   "at": 1796383878143
+   "at": 1796384777686
   },
   "0x56910d4409f3a0c78c64dd8d0545ff0705389870": {
    "pool": "0xd29893ffac8b29ec4db2cfe0cdb3fe1377c028ff",
    "symbol": "Index",
-   "at": 1796383878143
+   "at": 1796384777686
   },
   "0x7fe995a80075df3dc8ae11a9b82c7fe4202cd87f": {
    "pool": "0x2b0d0183d017c58b924401ca8ac362f6e01f0e9e",
    "symbol": "HMM",
-   "at": 1796383878143
+   "at": 1796384777686
   },
   "0xe934e36a439c94017b64a3fece66af12099abf50": {
    "pool": "0xd33c8fd38b06e989cdbd4dffdefab71c4bdd415b24964c8d69e38ff35b068f92",
    "symbol": "STONKBROKER",
-   "at": 1796383878143
+   "at": 1796384777686
   },
   "0x6330d8c3178a418788df01a47479c0ce7ccf450b": {
    "pool": "0x6707aeac7d0e519b083219d27bb427364363183a",
    "symbol": "COIN",
-   "at": 1796383878143
+   "at": 1796384777686
   },
   "0xfde368debe9e80f80785064a65719cec1f809dec": {
    "pool": "0xc7b8d8176ec8bd0658e4c2b6f8e269bcd7b1b444bc2b1e68b653e128481f6454",
    "symbol": "PEPONS",
-   "at": 1796383878143
+   "at": 1796384777686
   },
   "0xe83c85e1ead16fcfe85401e2b337fb4fb5b5cc96": {
    "pool": "0x0785dca2d20352f173f88dd63a0d052ce017a7ba729f5d2a78fdb77a535f7195",
    "symbol": "AUTONOMO",
-   "at": 1796383878143
+   "at": 1796384777686
   },
   "0x822cc93ffd030293e9842c30bbd678f530701867": {
    "pool": "0x1bad145c8f06444e0df81c28257cd20231bd1f16",
    "symbol": "BE",
-   "at": 1796383878143
+   "at": 1796384777686
   },
   "0x156e175dd063a8ce274c50654ef40e0032b3fbcf": {
    "pool": "0x5b7c404f1d7d77f9f3885ab13d7764f8a173028c",
    "symbol": "AVGO",
-   "at": 1796383878143
+   "at": 1796384777686
   },
   "0x43b07d15ce533bec5476d70c22a78a1b2b662155": {
    "pool": "0xb40196272a6d2eb5edf6d93bc4dc39856ad95e0e",
    "symbol": "mrna",
-   "at": 1796383878143
+   "at": 1796384777686
   },
   "0x32ac8c1d7672667d5ebdea22935f7b06fc8d496f": {
    "pool": "0x1c1f6e283a72a68c15c816324363c794151cf913",
    "symbol": "HOOD",
-   "at": 1796383878143
+   "at": 1796384777686
   },
   "0x9516922a56171ab9834b88864d1010a6d8633296": {
    "pool": "0xd24ce69798d867f94293c7b9ee85271a61834986",
    "symbol": "Artcoin",
-   "at": 1796383878143
+   "at": 1796384777686
   },
   "0xdafaa1ed0b9f5746a0cfa2be80371cf06a986977": {
    "pool": "0x3dde2e2ca95e3b2f1593796482e5871dd64919ddf844d306cd9af6a68b7a2b1f",
    "symbol": "UPOCH",
-   "at": 1796383878143
+   "at": 1796384777686
   },
   "0x86923f96303d656e4aa86d9d42d1e57ad2023fdc": {
    "pool": "0xe6e17efdbdd916526293cf1b509171be4ffb04f47c4a5fe1a7367acdaa6ffd82",
    "symbol": "AMD",
-   "at": 1796383878143
+   "at": 1796384777686
   },
   "0xc465130ac047cc363d3839b4de1c8f35cf8ae9fd": {
    "pool": "0x5394735ca0f081b9e17cdaf0b4c492daed942a3494f5cad2c5379fe341b81109",
    "symbol": "RIPPLES",
-   "at": 1796383878143
+   "at": 1796384777686
   },
   "0x8e62f281f282686fca6dcb39288069a93fc23f1c": {
    "pool": "0x451c0da3b774045a822a129eedcc5c667dcbfdd8",
    "symbol": "HOODRAT",
-   "at": 1796383878143
+   "at": 1796384777686
   },
   "0x4ea005168d7f09a7a0ba9d1def21a479950e44c2": {
    "pool": "0x0a2121a50a09ed0796ae81f9c53ff9398355a398",
    "symbol": "COST",
-   "at": 1796383878143
+   "at": 1796384777686
   },
   "0x168661c52e5922288dfb2b3f323b6cf90eb21e18": {
    "pool": "0xa6975f4720a95aa9cdfa9b010a065b0e941534c93f9fa708104c08f0ac029ca0",
    "symbol": "STRATEGY",
-   "at": 1796383878143
+   "at": 1796384777686
   },
   "0x01e6301bc1118be90cc6bc2d1b5c0c44bb883111": {
    "pool": "0x5e4ae95442e07e3c996890515d32c50cb5c975cc001df477ec53da5d3fd28e48",
    "symbol": "IGNITION",
-   "at": 1796383878143
+   "at": 1796384777686
   },
   "0x5d6ef090a1461b11c9427ac319260122d1c61e18": {
    "pool": "0xc39187cec78a076c41a4085598b4cc05be2ed9b04a3443167471fa0fc4984188",
    "symbol": "ICOIN",
-   "at": 1796383878143
+   "at": 1796384777686
   },
   "0xca9c78dd337a67f6e0077f65f5e9218719d30edf": {
    "pool": "0x0d662a58507a46cd6a22632228306dc0d9c26f5fce90c37ced3b8358db33deb3",
    "symbol": "NET",
-   "at": 1796383878143
+   "at": 1796384777686
   },
   "0xccee82fe024c36fa15e1005ede3e9e4787e23d09": {
    "pool": "0xd10e6245961d697d975963682ece9979e9917fbc",
    "symbol": "HIMS",
-   "at": 1796383878143
+   "at": 1796384777686
   },
   "0x6511c233790ec10f7d673c64dc82c3f941d57828": {
    "pool": "0xdb324dde34ef01debe23f8f8ab4bb6053154b5dea8646dec9d8ea65e414fad59",
    "symbol": "OAK",
-   "at": 1796383878143
+   "at": 1796384777686
   },
   "0xc9a981fee1f9dec688bb123ccdecc63d0debfc4e": {
    "pool": "0x26250ba84465454bc731f710e46f1f32b167d66b",
    "symbol": "gld",
-   "at": 1796383878143
+   "at": 1796384777686
   },
   "0x878fbde429e1b21522735ed9dcf25e752a119284": {
    "pool": "0x033ce00a47632145ae3eb147b8f58dcf57bf8f6de6bcd1045076ba6fdb93027f",
@@ -15576,36 +15549,6 @@
   ]
  },
  "funnel24h": [
-  {
-   "t": 1796298652240,
-   "scanned": 347,
-   "quickPass": 39,
-   "deepPass": 7,
-   "reasons": {
-    "liquidity too thin": 189,
-    "younger than 21d": 107,
-    "already pumping": 34,
-    "copycat ticker": 42,
-    "mcap under min (dead)": 107,
-    "mcap over max": 11,
-    "flagged suspicious on GeckoTerminal": 5,
-    "quality lane: liquidity under $100k": 3,
-    "too few buyers 24h": 225,
-    "almost no sellers (honeypot risk)": 196,
-    "top wallet too big": 6,
-    "top 10 wallets too concentrated": 1,
-    "quality lane: only 25% off its high (want 50–90%)": 2,
-    "quality lane: only 35% off its high (want 50–90%)": 1,
-    "quality lane: only 12% off its high (want 50–90%)": 1,
-    "quality lane: only 11% off its high (want 50–90%)": 2,
-    "quality lane: only 33% off its high (want 50–90%)": 1,
-    "quality lane: 93% off its high — too broken (want 50–90%)": 1,
-    "quality lane: under 5,000 holders": 3,
-    "quality lane: only 28% off its high (want 50–90%)": 1,
-    "quality lane: 90% off its high — too broken (want 50–90%)": 1,
-    "quality lane: 92% off its high — too broken (want 50–90%)": 1
-   }
-  },
   {
    "t": 1796299273554,
    "scanned": 332,
@@ -18255,6 +18198,34 @@
     "quality lane: under 5,000 holders": 3,
     "quality lane: 92% off its high — too broken (want 50–90%)": 1
    }
+  },
+  {
+   "t": 1796384777686,
+   "scanned": 325,
+   "quickPass": 37,
+   "deepPass": 10,
+   "reasons": {
+    "younger than 21d": 86,
+    "already pumping": 17,
+    "copycat ticker": 37,
+    "mcap under min (dead)": 96,
+    "liquidity too thin": 183,
+    "mcap over max": 10,
+    "flagged suspicious on GeckoTerminal": 5,
+    "quality lane: liquidity under $100k": 7,
+    "too few buyers 24h": 229,
+    "almost no sellers (honeypot risk)": 195,
+    "quality lane: only 28% off its high (want 50–90%)": 1,
+    "top wallet too big": 6,
+    "top 10 wallets too concentrated": 1,
+    "quality lane: only 27% off its high (want 50–90%)": 1,
+    "quality lane: only 13% off its high (want 50–90%)": 2,
+    "quality lane: only 32% off its high (want 50–90%)": 1,
+    "quality lane: only 29% off its high (want 50–90%)": 1,
+    "quality lane: only 30% off its high (want 50–90%)": 1,
+    "quality lane: under 5,000 holders": 2,
+    "quality lane: 92% off its high — too broken (want 50–90%)": 1
+   }
   }
  ],
  "universe": {
@@ -19496,10 +19467,10 @@
    "pool": "0x7fb585f108d921de3b197cf7e26b5aebc96b035fec13f972b868e008ea062394",
    "symbol": "INTC",
    "lane": "quality",
-   "at": 1796383878143,
+   "at": 1796384777686,
    "baseHigh": 63.9778773143519,
    "baseHourVol": 13965.667822419566,
-   "drawdownPct": 54.6415291388055,
+   "drawdownPct": 54.58560439522125,
    "volTrend": 1.5483801904900922,
    "score": 69,
    "type": "absorption",
@@ -19574,7 +19545,7 @@
    "pool": "0x237609918f330add285b8bc5f8f2922283d1c4c5",
    "symbol": "TENDIES",
    "lane": "quality",
-   "at": 1796383878143,
+   "at": 1796384777686,
    "baseHigh": 0.0031505545252804796,
    "baseHourVol": 2434.591503278084,
    "drawdownPct": 89.88950565822715,
@@ -19587,11 +19558,11 @@
    "pool": "0xd10e6245961d697d975963682ece9979e9917fbc",
    "symbol": "HIMS",
    "lane": "quality",
-   "at": 1796383878143,
+   "at": 1796384777686,
    "baseHigh": 16.0270486758084,
    "baseHourVol": 5577.0641614752685,
    "drawdownPct": 54.54557979186841,
-   "volTrend": 1.8970200259718455,
+   "volTrend": 1.897020025971845,
    "score": 71,
    "type": "absorption",
    "kind": "utility"
@@ -21052,48 +21023,6 @@
     "devPct": 0,
     "categories": [],
     "description": "Upoch is checkpointing and recovery infrastructure for autonomous AI agents on Robinhood Chain. Agents save encrypted checkpoints of their state, verified on-chain, so when something goes wrong (a bad trade, a crash, a broken tool call) they can roll back to the last good state instead of starting over. Each agent earns an Upoch Score from its on-chain checkpoint and recovery record.\n\nUPOCH is the project's token. Holders and stakers get free monthly credits for paid features (AI security reviews and hosted agents), and additional credits are bought by burning UPOCH. Upoch works with ElizaOS, "
-   }
-  },
-  "0x168661c52e5922288dfb2b3f323b6cf90eb21e18": {
-   "at": 1796377573125,
-   "info": {
-    "holders": 2839,
-    "top10PctRaw": 29.3854,
-    "twitter": "strategystock",
-    "telegram": null,
-    "websites": [
-     "https://app.long.xyz/tokens/0x168661c52e5922288dfb2b3f323b6cf90eb21e18"
-    ],
-    "discord": null,
-    "gtScore": 65.96825396825398,
-    "isHoneypot": false,
-    "devAddress": null,
-    "devPct": null,
-    "categories": [
-     "Strategy"
-    ],
-    "description": ""
-   }
-  },
-  "0x07ebb29a38fbcb41563817e5e19f2cec619c90d2": {
-   "at": 1796377573125,
-   "info": {
-    "holders": 4786,
-    "top10PctRaw": 83.3491,
-    "twitter": "BundleCatAI",
-    "telegram": "moshtrade",
-    "websites": [
-     "https://mosh.trade"
-    ],
-    "discord": null,
-    "gtScore": 62.7936507936508,
-    "isHoneypot": false,
-    "devAddress": "0x232f26ff2c2f4cb6f548ef1be7e817bdb4c397cd",
-    "devPct": 0,
-    "categories": [
-     "Animal"
-    ],
-    "description": "Bundlecat (BUN) is the first token launched on Mosh, a token launch protocol developed by UV Labs and deployed on Robinhood Chain. Mosh pairs new token launches with autonomous AI market-making agents. Under the Mosh model, token bundles are crowd-funded by participants and permanently locked in non-custodial smart contract vaults at the moment of launch. AI agents then use the locked tokens to provide liquidity and generate buy-side market activity, operating within contract-enforced rules that no individual, including the Mosh team, can override. Trading fees generated by agent activity are "
    }
   },
   "0xc9a981fee1f9dec688bb123ccdecc63d0debfc4e": {
@@ -22898,7 +22827,7 @@
    ]
   },
   "0x6707aeac7d0e519b083219d27bb427364363183a": {
-   "at": 1796380283932,
+   "at": 1796384777686,
    "c": [
     [
      1788652800000,
@@ -23617,13 +23546,13 @@
      98.6531615973033,
      99.46408531782768,
      94.3735129574941,
-     96.0122644016983,
-     146477.98453900043
+     96.3366412860014,
+     148487.01894319523
     ]
    ]
   },
   "0xd10e6245961d697d975963682ece9979e9917fbc": {
-   "at": 1796380283932,
+   "at": 1796384777686,
    "c": [
     [
      1788739200000,
@@ -24319,7 +24248,7 @@
      15.543531493671399,
      14.548070716701899,
      15.396803169558398,
-     374628.1572925151
+     374628.15729251504
     ],
     [
      1796342400000,
@@ -24327,12 +24256,12 @@
      15.494589518557198,
      14.849985910196299,
      15.1030013202232,
-     74558.763154454
+     74558.76315445399
     ]
    ]
   },
   "0xb8d9b6b622bb03dd06d95790553f327710a73d85d845a59fa9e652638ca96ae6": {
-   "at": 1796380283932,
+   "at": 1796384777686,
    "c": [
     [
      1788652800000,
@@ -25020,7 +24949,7 @@
      175.912123583437,
      167.63142724485198,
      171.020524252864,
-     231984.94429530023
+     231984.9442953002
     ],
     [
      1796083200000,
@@ -25051,13 +24980,13 @@
      181.917842398117,
      182.147514056728,
      171.73666434168598,
-     176.90935539661598,
-     52950.68177041809
+     175.586991473973,
+     56328.564115552916
     ]
    ]
   },
   "0x7fb585f108d921de3b197cf7e26b5aebc96b035fec13f972b868e008ea062394": {
-   "at": 1796380283932,
+   "at": 1796384777686,
    "c": [
     [
      1788652800000,
@@ -25776,13 +25705,13 @@
      62.882878341739,
      63.83504122252179,
      57.62437294123469,
-     59.632973763269796,
-     199341.45860108503
+     58.9985682747532,
+     211882.0220706459
     ]
    ]
   },
   "0x68beff3b4270ffbbb78a48d7670648909b9de6736456b0f450fee242e1d10a8b": {
-   "at": 1796380283932,
+   "at": 1796384777686,
    "c": [
     [
      1788652800000,
@@ -26494,15 +26423,15 @@
      264.91576438049196,
      249.48449945809298,
      258.356434206141,
-     341293.52597550617
+     341293.5259755062
     ],
     [
      1796342400000,
      258.356434206141,
      260.05610035232996,
      246.836358307898,
-     253.83716734250402,
-     69455.06958338435
+     252.74470860591495,
+     78099.46736899763
     ]
    ]
   },
@@ -26760,7 +26689,7 @@
    ]
   },
   "0x26250ba84465454bc731f710e46f1f32b167d66b": {
-   "at": 1796380283932,
+   "at": 1796384777686,
    "c": [
     [
      1788652800000,
@@ -27479,13 +27408,13 @@
      342.866364898391,
      344.43699255338294,
      331.68205240198597,
-     333.069127978687,
-     404975.2993581025
+     334.504430056806,
+     439499.8350417543
     ]
    ]
   },
   "0xe6e17efdbdd916526293cf1b509171be4ffb04f47c4a5fe1a7367acdaa6ffd82": {
-   "at": 1796381172446,
+   "at": 1796384777686,
    "c": [
     [
      1788652800000,
@@ -28204,13 +28133,13 @@
      490.7405302824199,
      504.183834996005,
      445.146393371842,
-     455.740371799195,
-     163708.31433408413
+     455.43359409343293,
+     169622.49398698076
     ]
    ]
   },
   "0x5b7c404f1d7d77f9f3885ab13d7764f8a173028c": {
-   "at": 1796381172446,
+   "at": 1796384777686,
    "c": [
     [
      1788652800000,
@@ -28929,13 +28858,13 @@
      344.215770575001,
      346.663029673451,
      329.062930141443,
-     333.47338420583594,
-     35083.47881894388
+     331.25740264585,
+     36033.783371528894
     ]
    ]
   },
   "0x09b8de3ded768478376d98fbbe80d09ae8e6cd3c": {
-   "at": 1796381172446,
+   "at": 1796384777686,
    "c": [
     [
      1792627200000,
@@ -29286,13 +29215,13 @@
      630.533124701058,
      630.533124701058,
      614.8124901958149,
-     623.5886429590439,
-     306987.09684605355
+     622.3645550297119,
+     314390.31339939416
     ]
    ]
   },
   "0x2b0d0183d017c58b924401ca8ac362f6e01f0e9e": {
-   "at": 1796381172446,
+   "at": 1796384777686,
    "c": [
     [
      1788652800000,
@@ -30011,13 +29940,13 @@
      0.0051274093476138295,
      0.00521699235151741,
      0.0045723792152075095,
-     0.004661824391872799,
-     27064.616304124396
+     0.0046376018715252095,
+     27521.51459438406
     ]
    ]
   },
   "0x0785dca2d20352f173f88dd63a0d052ce017a7ba729f5d2a78fdb77a535f7195": {
-   "at": 1796381172446,
+   "at": 1796384777686,
    "c": [
     [
      1793232000000,
@@ -30311,14 +30240,14 @@
      1796342400000,
      0.000117056286822855,
      0.000132427548771652,
-     0.0000912662482957474,
-     0.00009614896705132399,
-     7362.766451703523
+     0.00008570154735898329,
+     0.0000923278902596564,
+     8576.101489029623
     ]
    ]
   },
   "0xd33c8fd38b06e989cdbd4dffdefab71c4bdd415b24964c8d69e38ff35b068f92": {
-   "at": 1796381172446,
+   "at": 1796384777686,
    "c": [
     [
      1788652800000,
@@ -31037,8 +30966,8 @@
      0.0027959847099885498,
      0.0027959847099885498,
      0.0026224538409367,
-     0.00266853147257829,
-     6868.849890895122
+     0.0026449095577967697,
+     6907.842691618806
     ]
    ]
   },
@@ -33488,7 +33417,7 @@
    "pool": "0x5394735ca0f081b9e17cdaf0b4c492daed942a3494f5cad2c5379fe341b81109",
    "peakX": 1.671353015644296,
    "lowX": 0.5757166331812239,
-   "lastX": 0.7062552500141753,
+   "lastX": 0.7036134661410149,
    "outcome": null
   },
   {
@@ -33690,7 +33619,7 @@
    },
    "peakX": 1.0927438761047437,
    "lowX": 0.8753097863936395,
-   "lastX": 0.9322487832707541,
+   "lastX": 0.9292832025145639,
    "outcome": null
   },
   {
@@ -33801,7 +33730,7 @@
    },
    "peakX": 1.0985894926535844,
    "lowX": 0.8527447867675411,
-   "lastX": 1.0192361653088868,
+   "lastX": 1.0204928329194667,
    "outcome": null
   },
   {
@@ -33847,7 +33776,7 @@
    },
    "peakX": 1.0299023970727552,
    "lowX": 0.9318052765829453,
-   "lastX": 0.9925244251773625,
+   "lastX": 0.993577024661834,
    "outcome": null
   },
   {
@@ -33893,7 +33822,7 @@
    },
    "peakX": 1.0226956994982062,
    "lowX": 0.8191997904069359,
-   "lastX": 0.8724888259378796,
+   "lastX": 0.8697133478480992,
    "outcome": null
   },
   {
@@ -34028,7 +33957,7 @@
    },
    "peakX": 1.2217463799638226,
    "lowX": 0.8287065920663187,
-   "lastX": 0.857317020686571,
+   "lastX": 0.8405276687309104,
    "outcome": null
   },
   {
@@ -34074,7 +34003,7 @@
    },
    "peakX": 1.5565620636245596,
    "lowX": 0.6706833343794865,
-   "lastX": 0.8227548045384023,
+   "lastX": 0.8196772481249792,
    "outcome": null
   },
   {
@@ -34444,10 +34373,10 @@
   "0xddc66d450a48e1a17717c82304d5978bbc6b76a5": 1796380283932
  },
  "eth": {
-  "price": 1639.5445015685,
-  "h6": -0.11426072738848214,
-  "h24": -0.8625838779243056,
-  "d7": -4.861837165922944,
+  "price": 1634.66,
+  "h6": -0.2982525693025484,
+  "h24": -1.157932289682606,
+  "d7": -4.952786305702849,
   "trend": "flat"
  },
  "ethHistory": [
@@ -36144,7 +36073,7 @@
    "active": true,
    "milestones": {},
    "buyNotified": true,
-   "lastSeenAt": 1796383878143
+   "lastSeenAt": 1796384777686
   },
   "0xaa07a0e9209e16ac99708c3ec70159c6ef3128a3": {
    "symbol": "ORBIO",
@@ -36198,7 +36127,7 @@
    "firstPrice": 0.00443934000474481,
    "milestones": {},
    "lastSentAt": 1796256076359,
-   "lastSeenAt": 1796383878143,
+   "lastSeenAt": 1796384777686,
    "lastScore": 75,
    "lastTier": "watch",
    "lastPrice": 0.00276495384495841,
@@ -36277,7 +36206,7 @@
     "half": 1795206879037
    },
    "lastSentAt": 1793229365182,
-   "lastSeenAt": 1796383878143,
+   "lastSeenAt": 1796384777686,
    "lastScore": 82,
    "lastTier": "buy",
    "lastPrice": 29.2781897586159,
@@ -36291,7 +36220,7 @@
    "firstPrice": 64.7441426073613,
    "milestones": {},
    "lastSentAt": 1793772066483,
-   "lastSeenAt": 1796383878143,
+   "lastSeenAt": 1796384777686,
    "lastScore": 62,
    "lastTier": "buy",
    "lastPrice": 60.0178429787762,
