@@ -1,35 +1,35 @@
 # Robinhood Chain — why coins pumped (3–10x)
-_Generated 2026-12-06 21:58 UTC from 220 coins._
+_Generated 2026-12-07 14:23 UTC from 220 coins._
 
 ## The base rate
-96 times a coin matched our rules — every setup found since research began, 0 new today (21+ days old, $5k–$25M, 50%+ off its high, tight base with lows holding). Charts loaded for 116 of 220 coins.
-- **1 went 3–10x** within 30 days (our target)
+97 times a coin matched our rules — every setup found since research began, 1 new today (21+ days old, $5k–$25M, 50%+ off its high, tight base with lows holding). Charts loaded for 112 of 220 coins.
+- **2 went 3–10x** within 30 days (our target)
 - 3 went past 10x (outliers — listed, not used to learn)
-- 24 never reached 3x
+- 25 never reached 3x
 - Community check: 40 of 46 wallet-checked setups were thrown out (fewer than 15 real buyers, or wash trading).
 
-**Hit rate on real setups: 13%** (7 wins / 54). Any parameter is only worth adding if coins with it beat this.
+**Hit rate on real setups: 15%** (8 wins / 55). Any parameter is only worth adding if coins with it beat this.
 
 ## Which signals showed up before winners
 Ranked by how much more often they appear in 3–10x winners than in duds:
-- **Volume already rising on the setup day**: 3/7 winners vs 3/47 duds — 6.7× more common in winners
-- **Volume explosion (3×+) during the run** _(happens during the run — explains, can’t predict)_: 7/7 winners vs 15/47 duds — 3.1× more common in winners
-- **cat theme**: 1/7 winners vs 4/47 duds — 1.7× more common in winners
-- **hood theme**: 2/7 winners vs 13/47 duds — 1.0× more common in winners
-- **Token burns in the 2 weeks before**: 0/7 winners vs 5/47 duds — more common in duds
-- **frog theme**: 0/7 winners vs 2/47 duds — more common in duds
-- **Token burns during the run** _(happens during the run — explains, can’t predict)_: 0/7 winners vs 5/47 duds — more common in duds
-- **Buyers up 50%+ week-over-week**: 0/7 winners vs 3/47 duds — more common in duds
-- **Paired with a stock token**: 0/7 winners vs 3/47 duds — more common in duds
-- **dog theme**: 0/7 winners vs 1/47 duds — more common in duds
-- **ai theme**: 0/7 winners vs 1/47 duds — more common in duds
+- **Volume already rising on the setup day**: 3/8 winners vs 3/47 duds — 5.9× more common in winners
+- **Volume explosion (3×+) during the run** _(happens during the run — explains, can’t predict)_: 8/8 winners vs 15/47 duds — 3.1× more common in winners
+- **Paired with a stock token**: 1/8 winners vs 3/47 duds — 2.0× more common in winners
+- **cat theme**: 1/8 winners vs 4/47 duds — 1.5× more common in winners
+- **hood theme**: 2/8 winners vs 13/47 duds — more common in duds
+- **Token burns in the 2 weeks before**: 0/8 winners vs 5/47 duds — more common in duds
+- **frog theme**: 0/8 winners vs 2/47 duds — more common in duds
+- **Token burns during the run** _(happens during the run — explains, can’t predict)_: 0/8 winners vs 5/47 duds — more common in duds
+- **Buyers up 50%+ week-over-week**: 0/8 winners vs 3/47 duds — more common in duds
+- **dog theme**: 0/8 winners vs 1/47 duds — more common in duds
+- **ai theme**: 0/8 winners vs 1/47 duds — more common in duds
 
 ## Winners vs duds (middle value of each group)
-- **Volume on the setup day vs its 7-day average:** winners 0.9× vs duds 0.5×
+- **Volume on the setup day vs its 7-day average:** winners 1.1× vs duds 0.5×
 - **7-day price range (lower = tighter base):** winners 1.31× vs duds 1.33×
-- **Drop from all-time high:** winners 93% vs duds 92%
+- **Drop from all-time high:** winners 98% vs duds 92%
 - **Age:** winners 22 days vs duds 51 days
-- **Market cap:** winners $20k vs duds $45k
+- **Market cap:** winners $1389k vs duds $45k
 
 ## Why each winner pumped
 ### $DIH — 5.5× from $11k (2026-08-13, 3x in 11 days)
@@ -66,6 +66,11 @@ Ranked by how much more often they appear in 3–10x winners than in duds:
 - During: volume exploded to 163× normal on day 2
 - Check X (verified accounts): https://x.com/search?q=%24HOOD%20filter%3Ablue_verified&f=live
 
+### $AMC — 5.3× from $4204k (2026-11-11, 3x in 26 days)
+- Before: trades against a stock token
+- During: volume exploded to 38× normal on day 21
+- Check X (verified accounts): https://x.com/search?q=%24AMC%20filter%3Ablue_verified&f=live
+
 ## Moonshots (>10x, not used to learn)
 - $JUGGERNAUT — 10× from $1375k (2026-07-31)
 - $PONS — 32× from $15690k (2026-08-04)
@@ -89,6 +94,7 @@ Ranked by how much more often they appear in 3–10x winners than in duds:
 No wallet showed up early in multiple real winners yet — the sample grows every day.
 
 ## Notes
+- $AMC: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
 - $GENESIS: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
 - $WOOD: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
 - $HOODIE: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
@@ -99,4 +105,4 @@ No wallet showed up early in multiple real winners yet — the sample grows ever
 - $AD: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
 - $PEPONS: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
 
-_Wallet history: 9 setup(s) checked · history jump worked 25× / failed 0×._
+_Wallet history: 9 setup(s) checked · history jump worked 27× / failed 0×._
