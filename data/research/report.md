@@ -1,10 +1,10 @@
 # Robinhood Chain — why coins pumped (3–10x)
-_Generated 2026-12-07 14:23 UTC from 220 coins._
+_Generated 2026-12-08 03:39 UTC from 220 coins._
 
 ## The base rate
-97 times a coin matched our rules — every setup found since research began, 1 new today (21+ days old, $5k–$25M, 50%+ off its high, tight base with lows holding). Charts loaded for 112 of 220 coins.
+98 times a coin matched our rules — every setup found since research began, 1 new today (21+ days old, $5k–$25M, 50%+ off its high, tight base with lows holding). Charts loaded for 118 of 220 coins.
 - **2 went 3–10x** within 30 days (our target)
-- 3 went past 10x (outliers — listed, not used to learn)
+- 4 went past 10x (outliers — listed, not used to learn)
 - 25 never reached 3x
 - Community check: 40 of 46 wallet-checked setups were thrown out (fewer than 15 real buyers, or wash trading).
 
@@ -66,15 +66,16 @@ Ranked by how much more often they appear in 3–10x winners than in duds:
 - During: volume exploded to 163× normal on day 2
 - Check X (verified accounts): https://x.com/search?q=%24HOOD%20filter%3Ablue_verified&f=live
 
-### $AMC — 5.3× from $4204k (2026-11-11, 3x in 26 days)
+### $AMC — 5.3× from $4218k (2026-11-11, 3x in 26 days)
 - Before: trades against a stock token
-- During: volume exploded to 38× normal on day 21
+- During: volume exploded to 42× normal on day 21
 - Check X (verified accounts): https://x.com/search?q=%24AMC%20filter%3Ablue_verified&f=live
 
 ## Moonshots (>10x, not used to learn)
 - $JUGGERNAUT — 10× from $1375k (2026-07-31)
 - $PONS — 32× from $15690k (2026-08-04)
 - $COLLECT — 27× from $5k (2026-11-04)
+- $COLLECT — 100× from $5k (2026-10-18)
 
 ## Thrown out by the community check
 - $MARTIANS (DUD) — only 3 real buyers
@@ -85,9 +86,9 @@ Ranked by how much more often they appear in 3–10x winners than in duds:
 - $RIBBIT (DUD) — only 5 real buyers
 - $HOODS (DUD) — only 3 real buyers
 
-## After a pump: pullback odds (from 182 past pumps)
-- **+50–100% day** (55 examples): 84% pulled back 30%+ within a week · typically gave back 99% of the move (middle half: 70–117%) · low came after ~5 day(s) · 35% made a new high within 2 weeks · 38% gave back the whole move
-- **+100–200% day** (24 examples): 83% pulled back 30%+ within a week · typically gave back 101% of the move (middle half: 76–119%) · low came after ~6 day(s) · 33% made a new high within 2 weeks · 54% gave back the whole move
+## After a pump: pullback odds (from 185 past pumps)
+- **+50–100% day** (56 examples): 84% pulled back 30%+ within a week · typically gave back 99% of the move (middle half: 87–117%) · low came after ~5 day(s) · 36% made a new high within 2 weeks · 39% gave back the whole move
+- **+100–200% day** (26 examples): 85% pulled back 30%+ within a week · typically gave back 101% of the move (middle half: 76–114%) · low came after ~6 day(s) · 31% made a new high within 2 weeks · 58% gave back the whole move
 - **+200+% day** (103 examples): 89% pulled back 30%+ within a week · typically gave back 99% of the move (middle half: 83–100%) · low came after ~5 day(s) · 16% made a new high within 2 weeks · 24% gave back the whole move
 
 ## Smart wallets
@@ -96,6 +97,7 @@ No wallet showed up early in multiple real winners yet — the sample grows ever
 ## Notes
 - $AMC: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
 - $GENESIS: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
+- $COLLECT: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
 - $WOOD: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
 - $HOODIE: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
 - $RETAIL: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
@@ -105,4 +107,4 @@ No wallet showed up early in multiple real winners yet — the sample grows ever
 - $AD: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
 - $PEPONS: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
 
-_Wallet history: 9 setup(s) checked · history jump worked 27× / failed 0×._
+_Wallet history: 9 setup(s) checked · history jump worked 28× / failed 0×._
