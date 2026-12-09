@@ -1,8 +1,8 @@
 # Robinhood Chain — why coins pumped (3–10x)
-_Generated 2026-12-09 00:51 UTC from 220 coins._
+_Generated 2026-12-09 14:23 UTC from 220 coins._
 
 ## The base rate
-101 times a coin matched our rules — every setup found since research began, 1 new today (21+ days old, $5k–$25M, 50%+ off its high, tight base with lows holding). Charts loaded for 110 of 220 coins.
+101 times a coin matched our rules — every setup found since research began, 0 new today (21+ days old, $5k–$25M, 50%+ off its high, tight base with lows holding). Charts loaded for 116 of 220 coins.
 - **4 went 3–10x** within 30 days (our target)
 - 4 went past 10x (outliers — listed, not used to learn)
 - 30 never reached 3x
@@ -66,7 +66,7 @@ Ranked by how much more often they appear in 3–10x winners than in duds:
 - During: volume exploded to 163× normal on day 2
 - Check X (verified accounts): https://x.com/search?q=%24HOOD%20filter%3Ablue_verified&f=live
 
-### $AMC — 5.3× from $4210k (2026-11-11, 3x in 26 days)
+### $AMC — 5.3× from $4129k (2026-11-11, 3x in 26 days)
 - Before: trades against a stock token
 - During: volume exploded to 42× normal on day 21
 - Check X (verified accounts): https://x.com/search?q=%24AMC%20filter%3Ablue_verified&f=live
@@ -89,7 +89,7 @@ Ranked by how much more often they appear in 3–10x winners than in duds:
 ## After a pump: pullback odds (from 186 past pumps)
 - **+50–100% day** (57 examples): 84% pulled back 30%+ within a week · typically gave back 99% of the move (middle half: 87–117%) · low came after ~5 day(s) · 35% made a new high within 2 weeks · 40% gave back the whole move
 - **+100–200% day** (26 examples): 85% pulled back 30%+ within a week · typically gave back 101% of the move (middle half: 76–114%) · low came after ~6 day(s) · 31% made a new high within 2 weeks · 58% gave back the whole move
-- **+200+% day** (103 examples): 89% pulled back 30%+ within a week · typically gave back 99% of the move (middle half: 83–100%) · low came after ~5 day(s) · 16% made a new high within 2 weeks · 24% gave back the whole move
+- **+200+% day** (103 examples): 89% pulled back 30%+ within a week · typically gave back 99% of the move (middle half: 83–100%) · low came after ~5 day(s) · 16% made a new high within 2 weeks · 23% gave back the whole move
 
 ## Smart wallets
 No wallet showed up early in multiple real winners yet — the sample grows every day.
