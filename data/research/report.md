@@ -1,12 +1,12 @@
 # Robinhood Chain — why coins pumped (3–10x)
-_Generated 2026-12-08 14:23 UTC from 220 coins._
+_Generated 2026-12-09 00:51 UTC from 220 coins._
 
 ## The base rate
-100 times a coin matched our rules — every setup found since research began, 2 new today (21+ days old, $5k–$25M, 50%+ off its high, tight base with lows holding). Charts loaded for 116 of 220 coins.
-- **3 went 3–10x** within 30 days (our target)
+101 times a coin matched our rules — every setup found since research began, 1 new today (21+ days old, $5k–$25M, 50%+ off its high, tight base with lows holding). Charts loaded for 110 of 220 coins.
+- **4 went 3–10x** within 30 days (our target)
 - 4 went past 10x (outliers — listed, not used to learn)
-- 29 never reached 3x
-- Community check: 41 of 47 wallet-checked setups were thrown out (fewer than 15 real buyers, or wash trading).
+- 30 never reached 3x
+- Community check: 42 of 48 wallet-checked setups were thrown out (fewer than 15 real buyers, or wash trading).
 
 **Hit rate on real setups: 14%** (8 wins / 56). Any parameter is only worth adding if coins with it beat this.
 
@@ -79,6 +79,12 @@ Ranked by how much more often they appear in 3–10x winners than in duds:
 
 ## Thrown out by the community check
 - $🪶 (DUD) — only 12 real buyers
+- $MARTIANS (DUD) — only 3 real buyers
+- $KARDASHEV (DUD) — only 4 real buyers
+- $HUMANITY (DUD) — only 2 real buyers
+- $AIPE (DUD) — only 6 real buyers
+- $RETAIL (DUD) — only 1 real buyers
+- $AGE (DUD) — only 2 real buyers
 
 ## After a pump: pullback odds (from 186 past pumps)
 - **+50–100% day** (57 examples): 84% pulled back 30%+ within a week · typically gave back 99% of the move (middle half: 87–117%) · low came after ~5 day(s) · 35% made a new high within 2 weeks · 40% gave back the whole move
@@ -89,17 +95,16 @@ Ranked by how much more often they appear in 3–10x winners than in duds:
 No wallet showed up early in multiple real winners yet — the sample grows every day.
 
 ## Notes
+- $DIH: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
 - $🪶: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
 - $AMC: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
 - $GENESIS: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
 - $COLLECT: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
 - $mShare: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
-- $AMC: wallet history unavailable (network error for https://api.blockscout.com/4663/api/v2/tok)
-- $MARTIANS: wallet history unavailable (api.blockscout.com skipped for the rest of this run (kept fa)
-- $KARDASHEV: wallet history unavailable (api.blockscout.com skipped for the rest of this run (kept fa)
-- $WOOD: wallet history unavailable (api.blockscout.com skipped for the rest of this run (kept fa)
-- $AIPE: wallet history unavailable (api.blockscout.com skipped for the rest of this run (kept fa)
-- $HOODIE: wallet history unavailable (api.blockscout.com skipped for the rest of this run (kept fa)
-- $RETAIL: wallet history unavailable (api.blockscout.com skipped for the rest of this run (kept fa)
+- $WOOD: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
+- $HOODIE: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
+- $RETAIL: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
+- $RAREFRIENDS: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
+- $HMM: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
 
-_Wallet history: 1 setup(s) checked · history jump worked 9× / failed 0×._
+_Wallet history: 8 setup(s) checked · history jump worked 30× / failed 0×._
