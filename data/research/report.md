@@ -1,11 +1,11 @@
 # Robinhood Chain — why coins pumped (3–10x)
-_Generated 2026-12-10 05:06 UTC from 220 coins._
+_Generated 2026-12-10 14:24 UTC from 220 coins._
 
 ## The base rate
-102 times a coin matched our rules — every setup found since research began, 1 new today (21+ days old, $5k–$25M, 50%+ off its high, tight base with lows holding). Charts loaded for 116 of 220 coins.
+102 times a coin matched our rules — every setup found since research began, 0 new today (21+ days old, $5k–$25M, 50%+ off its high, tight base with lows holding). Charts loaded for 116 of 220 coins.
 - **3 went 3–10x** within 30 days (our target)
 - 4 went past 10x (outliers — listed, not used to learn)
-- 31 never reached 3x
+- 28 never reached 3x
 - Community check: 43 of 49 wallet-checked setups were thrown out (fewer than 15 real buyers, or wash trading).
 
 **Hit rate on real setups: 14%** (8 wins / 56). Any parameter is only worth adding if coins with it beat this.
@@ -78,6 +78,7 @@ Ranked by how much more often they appear in 3–10x winners than in duds:
 - $COLLECT — 100× from $5k (2026-10-18)
 
 ## Thrown out by the community check
+- $VRAX (DUD) — only 1 real buyers
 - $HYPERCAT (DUD) — only 7 real buyers
 - $SI (DUD) — only 1 real buyers
 - $🪶 (DUD) — only 12 real buyers
@@ -109,4 +110,4 @@ No wallet showed up early in multiple real winners yet — the sample grows ever
 - $RAREFRIENDS: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
 - $HMM: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
 
-_Wallet history: 9 setup(s) checked · history jump worked 30× / failed 0×._
+_Wallet history: 10 setup(s) checked · history jump worked 30× / failed 0×._
