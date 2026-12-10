@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-09T00:02:04Z",
+ "updated": "2026-12-10T04:04:30Z",
  "error": null,
  "stages": {
   "insiders": {
    "ok": true,
-   "sec": 7
+   "sec": 12
   }
  },
- "minutes": 0.1,
+ "minutes": 0.2,
  "providers": {
   "sec_edgar": {
    "name": "SEC EDGAR (submissions, XBRL company facts, Form 4, 13F, 8-K)",
@@ -19,10 +19,10 @@
    "limits": "10 requests/second, must send an identifying User-Agent",
    "licensing": "public domain US government data",
    "status": "down",
-   "calls": 6,
-   "errors": 3,
-   "last_error": "403 https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/form.20261207.idx <?xml version=\"1.0\" encoding=\"UTF-8\"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>FJY8A9",
-   "checked": "2026-12-09T00:02:04Z"
+   "calls": 9,
+   "errors": 4,
+   "last_error": "403 https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/form.20261207.idx <?xml version=\"1.0\" encoding=\"UTF-8\"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>Q3XKCA",
+   "checked": "2026-12-10T04:04:30Z"
   },
   "yahoo": {
    "name": "Yahoo Finance chart API",
@@ -34,7 +34,7 @@
    "limits": "unpublished; throttled to ~3/s",
    "licensing": "personal research use only; not licensed real-time data; may change without notice",
    "status": "not used this run",
-   "checked": "2026-12-09T00:02:04Z"
+   "checked": "2026-12-10T04:04:30Z"
   },
   "fred": {
    "name": "FRED (St. Louis Fed)",
@@ -46,7 +46,7 @@
    "limits": "keyless CSV download",
    "licensing": "public, cite source",
    "status": "not used this run",
-   "checked": "2026-12-09T00:02:04Z"
+   "checked": "2026-12-10T04:04:30Z"
   },
   "bank_of_canada": {
    "name": "Bank of Canada Valet API",
@@ -58,7 +58,7 @@
    "limits": "none published",
    "licensing": "open",
    "status": "not used this run",
-   "checked": "2026-12-09T00:02:04Z"
+   "checked": "2026-12-10T04:04:30Z"
   },
   "openfigi": {
    "name": "OpenFIGI mapping",
@@ -70,7 +70,7 @@
    "limits": "25 requests/min keyless",
    "licensing": "open",
    "status": "not used this run",
-   "checked": "2026-12-09T00:02:04Z"
+   "checked": "2026-12-10T04:04:30Z"
   },
   "google_news": {
    "name": "Google News RSS (discovery only)",
@@ -82,7 +82,7 @@
    "limits": "throttled",
    "licensing": "headlines and links only; articles are not copied",
    "status": "not used this run",
-   "checked": "2026-12-09T00:02:04Z"
+   "checked": "2026-12-10T04:04:30Z"
   },
   "sedar_plus": {
    "name": "SEDAR+ (Canadian filings)",
@@ -124,15 +124,15 @@
  },
  "http": {
   "www.sec.gov": {
-   "calls": 6,
+   "calls": 9,
    "ok": 0,
-   "errors": 3,
-   "retries": 3,
+   "errors": 4,
+   "retries": 5,
    "r429": 0,
-   "seconds": 2.6,
-   "cache_hits": 1,
-   "last_error": "403 https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/form.20261207.idx <?xml version=\"1.0\" encoding=\"UTF-8\"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>FJY8A9",
-   "consecutive_fail": 3
+   "seconds": 4.4,
+   "cache_hits": 0,
+   "last_error": "403 https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/form.20261207.idx <?xml version=\"1.0\" encoding=\"UTF-8\"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>Q3XKCA",
+   "consecutive_fail": 4
   }
  }
 }
