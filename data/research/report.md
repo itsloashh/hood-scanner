@@ -1,12 +1,12 @@
 # Robinhood Chain — why coins pumped (3–10x)
-_Generated 2026-12-11 07:11 UTC from 220 coins._
+_Generated 2026-12-11 14:23 UTC from 220 coins._
 
 ## The base rate
-103 times a coin matched our rules — every setup found since research began, 1 new today (21+ days old, $5k–$25M, 50%+ off its high, tight base with lows holding). Charts loaded for 113 of 220 coins.
+104 times a coin matched our rules — every setup found since research began, 1 new today (21+ days old, $5k–$25M, 50%+ off its high, tight base with lows holding). Charts loaded for 110 of 220 coins.
 - **3 went 3–10x** within 30 days (our target)
-- 4 went past 10x (outliers — listed, not used to learn)
-- 26 never reached 3x
-- Community check: 44 of 50 wallet-checked setups were thrown out (fewer than 15 real buyers, or wash trading).
+- 5 went past 10x (outliers — listed, not used to learn)
+- 24 never reached 3x
+- Community check: 45 of 51 wallet-checked setups were thrown out (fewer than 15 real buyers, or wash trading).
 
 **Hit rate on real setups: 14%** (8 wins / 56). Any parameter is only worth adding if coins with it beat this.
 
@@ -66,7 +66,7 @@ Ranked by how much more often they appear in 3–10x winners than in duds:
 - During: volume exploded to 163× normal on day 2
 - Check X (verified accounts): https://x.com/search?q=%24HOOD%20filter%3Ablue_verified&f=live
 
-### $AMC — 5.3× from $4213k (2026-11-11, 3x in 26 days)
+### $AMC — 5.3× from $4218k (2026-11-11, 3x in 26 days)
 - Before: trades against a stock token
 - During: volume exploded to 42× normal on day 21
 - Check X (verified accounts): https://x.com/search?q=%24AMC%20filter%3Ablue_verified&f=live
@@ -76,6 +76,7 @@ Ranked by how much more often they appear in 3–10x winners than in duds:
 - $PONS — 32× from $15690k (2026-08-04)
 - $COLLECT — 27× from $5k (2026-11-04)
 - $COLLECT — 100× from $5k (2026-10-18)
+- $darwin — 29× from $28k (2026-11-28)
 
 ## Thrown out by the community check
 - $BabyBull (DUD) — only 4 real buyers
@@ -87,7 +88,7 @@ Ranked by how much more often they appear in 3–10x winners than in duds:
 - $MARTIANS (DUD) — only 3 real buyers
 - $KARDASHEV (DUD) — only 4 real buyers
 - $HUMANITY (DUD) — only 2 real buyers
-- $AIPE (DUD) — only 6 real buyers
+- $darwin (MOON) — only 5 real buyers
 
 ## After a pump: pullback odds (from 186 past pumps)
 - **+50–100% day** (57 examples): 84% pulled back 30%+ within a week · typically gave back 99% of the move (middle half: 87–117%) · low came after ~5 day(s) · 35% made a new high within 2 weeks · 40% gave back the whole move
@@ -107,6 +108,5 @@ No wallet showed up early in multiple real winners yet — the sample grows ever
 - $mShare: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
 - $WOOD: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
 - $HOODIE: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
-- $RETAIL: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
 
-_Wallet history: 11 setup(s) checked · history jump worked 30× / failed 0×._
+_Wallet history: 11 setup(s) checked · history jump worked 29× / failed 0×._
