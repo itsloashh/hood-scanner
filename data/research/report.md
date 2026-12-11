@@ -1,12 +1,12 @@
 # Robinhood Chain — why coins pumped (3–10x)
-_Generated 2026-12-10 14:24 UTC from 220 coins._
+_Generated 2026-12-11 07:11 UTC from 220 coins._
 
 ## The base rate
-102 times a coin matched our rules — every setup found since research began, 0 new today (21+ days old, $5k–$25M, 50%+ off its high, tight base with lows holding). Charts loaded for 116 of 220 coins.
+103 times a coin matched our rules — every setup found since research began, 1 new today (21+ days old, $5k–$25M, 50%+ off its high, tight base with lows holding). Charts loaded for 113 of 220 coins.
 - **3 went 3–10x** within 30 days (our target)
 - 4 went past 10x (outliers — listed, not used to learn)
-- 28 never reached 3x
-- Community check: 43 of 49 wallet-checked setups were thrown out (fewer than 15 real buyers, or wash trading).
+- 26 never reached 3x
+- Community check: 44 of 50 wallet-checked setups were thrown out (fewer than 15 real buyers, or wash trading).
 
 **Hit rate on real setups: 14%** (8 wins / 56). Any parameter is only worth adding if coins with it beat this.
 
@@ -36,7 +36,7 @@ Ranked by how much more often they appear in 3–10x winners than in duds:
 - During: volume exploded to 18× normal on day 1
 - Check X (verified accounts): https://x.com/search?q=%24DIH%20filter%3Ablue_verified&f=live
 
-### $🪶 — 3.5× from $19k (2026-08-04, 3x in 2 days)
+### $🪶 — 3.5× from $20k (2026-08-04, 3x in 2 days)
 - Before: volume already 1.8× normal on the setup day
 - During: volume exploded to 24× normal on day 1
 - Check X (verified accounts): https://x.com/search?q=%24%F0%9F%AA%B6%20filter%3Ablue_verified&f=live
@@ -66,7 +66,7 @@ Ranked by how much more often they appear in 3–10x winners than in duds:
 - During: volume exploded to 163× normal on day 2
 - Check X (verified accounts): https://x.com/search?q=%24HOOD%20filter%3Ablue_verified&f=live
 
-### $AMC — 5.3× from $4210k (2026-11-11, 3x in 26 days)
+### $AMC — 5.3× from $4213k (2026-11-11, 3x in 26 days)
 - Before: trades against a stock token
 - During: volume exploded to 42× normal on day 21
 - Check X (verified accounts): https://x.com/search?q=%24AMC%20filter%3Ablue_verified&f=live
@@ -78,6 +78,8 @@ Ranked by how much more often they appear in 3–10x winners than in duds:
 - $COLLECT — 100× from $5k (2026-10-18)
 
 ## Thrown out by the community check
+- $BabyBull (DUD) — only 4 real buyers
+- $FILLED (DUD) — only 4 real buyers
 - $VRAX (DUD) — only 1 real buyers
 - $HYPERCAT (DUD) — only 7 real buyers
 - $SI (DUD) — only 1 real buyers
@@ -86,8 +88,6 @@ Ranked by how much more often they appear in 3–10x winners than in duds:
 - $KARDASHEV (DUD) — only 4 real buyers
 - $HUMANITY (DUD) — only 2 real buyers
 - $AIPE (DUD) — only 6 real buyers
-- $RETAIL (DUD) — only 1 real buyers
-- $AGE (DUD) — only 2 real buyers
 
 ## After a pump: pullback odds (from 186 past pumps)
 - **+50–100% day** (57 examples): 84% pulled back 30%+ within a week · typically gave back 99% of the move (middle half: 87–117%) · low came after ~5 day(s) · 35% made a new high within 2 weeks · 40% gave back the whole move
@@ -102,12 +102,11 @@ No wallet showed up early in multiple real winners yet — the sample grows ever
 - $🪶: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
 - $AMC: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
 - $COLLECT: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
+- $STONKBROKER: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
 - $JOLLY: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
 - $mShare: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
 - $WOOD: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
 - $HOODIE: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
 - $RETAIL: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
-- $RAREFRIENDS: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
-- $HMM: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
 
-_Wallet history: 10 setup(s) checked · history jump worked 30× / failed 0×._
+_Wallet history: 11 setup(s) checked · history jump worked 30× / failed 0×._
