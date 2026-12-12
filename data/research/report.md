@@ -1,11 +1,11 @@
 # Robinhood Chain — why coins pumped (3–10x)
-_Generated 2026-12-12 07:08 UTC from 220 coins._
+_Generated 2026-12-12 14:23 UTC from 220 coins._
 
 ## The base rate
-104 times a coin matched our rules — every setup found since research began, 0 new today (21+ days old, $5k–$25M, 50%+ off its high, tight base with lows holding). Charts loaded for 110 of 220 coins.
+104 times a coin matched our rules — every setup found since research began, 0 new today (21+ days old, $5k–$25M, 50%+ off its high, tight base with lows holding). Charts loaded for 89 of 220 coins.
 - **3 went 3–10x** within 30 days (our target)
 - 5 went past 10x (outliers — listed, not used to learn)
-- 25 never reached 3x
+- 19 never reached 3x
 - Community check: 45 of 51 wallet-checked setups were thrown out (fewer than 15 real buyers, or wash trading).
 
 **Hit rate on real setups: 14%** (8 wins / 56). Any parameter is only worth adding if coins with it beat this.
@@ -79,15 +79,11 @@ Ranked by how much more often they appear in 3–10x winners than in duds:
 - $darwin — 29× from $7k (2026-11-28)
 
 ## Thrown out by the community check
-- $BabyBull (DUD) — only 4 real buyers
 - $FILLED (DUD) — only 4 real buyers
 - $VRAX (DUD) — only 1 real buyers
 - $HYPERCAT (DUD) — only 7 real buyers
 - $SI (DUD) — only 1 real buyers
 - $🪶 (DUD) — only 12 real buyers
-- $MARTIANS (DUD) — only 3 real buyers
-- $KARDASHEV (DUD) — only 4 real buyers
-- $HUMANITY (DUD) — only 2 real buyers
 - $darwin (MOON) — only 5 real buyers
 
 ## After a pump: pullback odds (from 186 past pumps)
@@ -107,8 +103,9 @@ No wallet showed up early in multiple real winners yet — the sample grows ever
 - $STONKBROKER: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
 - $JOLLY: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
 - $mShare: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
-- $WOOD: wallet history unavailable (network error for https://api.blockscout.com/4663/api/v2/tok)
-- $WOOD: wallet history unavailable (api.blockscout.com skipped for the rest of this run (kept fa)
-- $AIPE: wallet history unavailable (api.blockscout.com skipped for the rest of this run (kept fa)
+- $AMC: wallet history unavailable (network error for https://api.blockscout.com/4663/api/v2/tok)
+- $MARTIANS: wallet history unavailable (api.blockscout.com skipped for the rest of this run (kept fa)
+- $KARDASHEV: wallet history unavailable (api.blockscout.com skipped for the rest of this run (kept fa)
+- $HUMANITY: wallet history unavailable (api.blockscout.com skipped for the rest of this run (kept fa)
 
-_Wallet history: 10 setup(s) checked · history jump worked 25× / failed 0×._
+_Wallet history: 6 setup(s) checked · history jump worked 20× / failed 0×._
