@@ -1,11 +1,11 @@
 # Robinhood Chain — why coins pumped (3–10x)
-_Generated 2026-12-13 05:39 UTC from 220 coins._
+_Generated 2026-12-13 14:23 UTC from 220 coins._
 
 ## The base rate
-107 times a coin matched our rules — every setup found since research began, 3 new today (21+ days old, $5k–$25M, 50%+ off its high, tight base with lows holding). Charts loaded for 116 of 220 coins.
+107 times a coin matched our rules — every setup found since research began, 0 new today (21+ days old, $5k–$25M, 50%+ off its high, tight base with lows holding). Charts loaded for 111 of 220 coins.
 - **3 went 3–10x** within 30 days (our target)
 - 5 went past 10x (outliers — listed, not used to learn)
-- 25 never reached 3x
+- 24 never reached 3x
 - Community check: 47 of 53 wallet-checked setups were thrown out (fewer than 15 real buyers, or wash trading).
 
 **Hit rate on real setups: 14%** (8 wins / 57). Any parameter is only worth adding if coins with it beat this.
@@ -106,6 +106,5 @@ No wallet showed up early in multiple real winners yet — the sample grows ever
 - $mShare: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
 - $Monkey: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
 - $WOOD: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
-- $HOODIE: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
 
-_Wallet history: 9 setup(s) checked · history jump worked 28× / failed 0×._
+_Wallet history: 9 setup(s) checked · history jump worked 27× / failed 0×._
