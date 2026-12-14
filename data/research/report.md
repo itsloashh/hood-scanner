@@ -1,8 +1,8 @@
 # Robinhood Chain — why coins pumped (3–10x)
-_Generated 2026-12-14 05:10 UTC from 220 coins._
+_Generated 2026-12-14 14:24 UTC from 220 coins._
 
 ## The base rate
-107 times a coin matched our rules — every setup found since research began, 0 new today (21+ days old, $5k–$25M, 50%+ off its high, tight base with lows holding). Charts loaded for 116 of 220 coins.
+107 times a coin matched our rules — every setup found since research began, 0 new today (21+ days old, $5k–$25M, 50%+ off its high, tight base with lows holding). Charts loaded for 109 of 220 coins.
 - **3 went 3–10x** within 30 days (our target)
 - 5 went past 10x (outliers — listed, not used to learn)
 - 23 never reached 3x
@@ -66,7 +66,7 @@ Ranked by how much more often they appear in 3–10x winners than in duds:
 - During: volume exploded to 163× normal on day 2
 - Check X (verified accounts): https://x.com/search?q=%24HOOD%20filter%3Ablue_verified&f=live
 
-### $AMC — 5.3× from $4201k (2026-11-11, 3x in 26 days)
+### $AMC — 5.3× from $4202k (2026-11-11, 3x in 26 days)
 - Before: trades against a stock token
 - During: volume exploded to 42× normal on day 21
 - Check X (verified accounts): https://x.com/search?q=%24AMC%20filter%3Ablue_verified&f=live
