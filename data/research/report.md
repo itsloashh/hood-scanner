@@ -1,11 +1,11 @@
 # Robinhood Chain — why coins pumped (3–10x)
-_Generated 2026-12-14 14:24 UTC from 220 coins._
+_Generated 2026-12-15 11:33 UTC from 220 coins._
 
 ## The base rate
-107 times a coin matched our rules — every setup found since research began, 0 new today (21+ days old, $5k–$25M, 50%+ off its high, tight base with lows holding). Charts loaded for 109 of 220 coins.
+107 times a coin matched our rules — every setup found since research began, 0 new today (21+ days old, $5k–$25M, 50%+ off its high, tight base with lows holding). Charts loaded for 119 of 220 coins.
 - **3 went 3–10x** within 30 days (our target)
 - 5 went past 10x (outliers — listed, not used to learn)
-- 23 never reached 3x
+- 26 never reached 3x
 - Community check: 47 of 53 wallet-checked setups were thrown out (fewer than 15 real buyers, or wash trading).
 
 **Hit rate on real setups: 14%** (8 wins / 57). Any parameter is only worth adding if coins with it beat this.
@@ -66,7 +66,7 @@ Ranked by how much more often they appear in 3–10x winners than in duds:
 - During: volume exploded to 163× normal on day 2
 - Check X (verified accounts): https://x.com/search?q=%24HOOD%20filter%3Ablue_verified&f=live
 
-### $AMC — 5.3× from $4202k (2026-11-11, 3x in 26 days)
+### $AMC — 5.3× from $4210k (2026-11-11, 3x in 26 days)
 - Before: trades against a stock token
 - During: volume exploded to 42× normal on day 21
 - Check X (verified accounts): https://x.com/search?q=%24AMC%20filter%3Ablue_verified&f=live
@@ -79,19 +79,21 @@ Ranked by how much more often they appear in 3–10x winners than in duds:
 - $darwin — 29× from $7k (2026-11-28)
 
 ## Thrown out by the community check
+- $SCALE (DUD) — only 13 real buyers
+- $SCALE (DUD) — only 10 real buyers
+- $SCALE (DUD) — only 6 real buyers
 - $VRAX (DUD) — only 1 real buyers
 - $SI (DUD) — only 1 real buyers
 - $Monkey (DUD) — only 7 real buyers
 - $Monkey (DUD) — only 14 real buyers
-- $🪶 (DUD) — only 12 real buyers
+- $🪶 (DUD) — only 13 real buyers
 - $MARTIANS (DUD) — only 3 real buyers
 - $KARDASHEV (DUD) — only 4 real buyers
-- $HUMANITY (DUD) — only 2 real buyers
 
-## After a pump: pullback odds (from 187 past pumps)
+## After a pump: pullback odds (from 188 past pumps)
 - **+50–100% day** (56 examples): 84% pulled back 30%+ within a week · typically gave back 99% of the move (middle half: 87–117%) · low came after ~5 day(s) · 36% made a new high within 2 weeks · 39% gave back the whole move
 - **+100–200% day** (27 examples): 85% pulled back 30%+ within a week · typically gave back 101% of the move (middle half: 76–119%) · low came after ~6 day(s) · 30% made a new high within 2 weeks · 59% gave back the whole move
-- **+200+% day** (104 examples): 89% pulled back 30%+ within a week · typically gave back 99% of the move (middle half: 84–100%) · low came after ~5 day(s) · 15% made a new high within 2 weeks · 23% gave back the whole move
+- **+200+% day** (105 examples): 89% pulled back 30%+ within a week · typically gave back 99% of the move (middle half: 83–100%) · low came after ~5 day(s) · 15% made a new high within 2 weeks · 23% gave back the whole move
 
 ## Smart wallets
 No wallet showed up early in multiple real winners yet — the sample grows every day.
@@ -106,4 +108,4 @@ No wallet showed up early in multiple real winners yet — the sample grows ever
 - $Monkey: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
 - $WOOD: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
 
-_Wallet history: 8 setup(s) checked · history jump worked 26× / failed 0×._
+_Wallet history: 11 setup(s) checked · history jump worked 29× / failed 0×._
