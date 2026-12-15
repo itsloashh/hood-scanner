@@ -1,35 +1,35 @@
 # Robinhood Chain — why coins pumped (3–10x)
-_Generated 2026-12-15 11:33 UTC from 220 coins._
+_Generated 2026-12-15 14:23 UTC from 220 coins._
 
 ## The base rate
-107 times a coin matched our rules — every setup found since research began, 0 new today (21+ days old, $5k–$25M, 50%+ off its high, tight base with lows holding). Charts loaded for 119 of 220 coins.
+108 times a coin matched our rules — every setup found since research began, 1 new today (21+ days old, $5k–$25M, 50%+ off its high, tight base with lows holding). Charts loaded for 112 of 220 coins.
 - **3 went 3–10x** within 30 days (our target)
 - 5 went past 10x (outliers — listed, not used to learn)
-- 26 never reached 3x
+- 23 never reached 3x
 - Community check: 47 of 53 wallet-checked setups were thrown out (fewer than 15 real buyers, or wash trading).
 
-**Hit rate on real setups: 14%** (8 wins / 57). Any parameter is only worth adding if coins with it beat this.
+**Hit rate on real setups: 14%** (8 wins / 58). Any parameter is only worth adding if coins with it beat this.
 
 ## Which signals showed up before winners
 Ranked by how much more often they appear in 3–10x winners than in duds:
-- **Volume already rising on the setup day**: 3/8 winners vs 3/49 duds — 6.1× more common in winners
-- **Volume explosion (3×+) during the run** _(happens during the run — explains, can’t predict)_: 8/8 winners vs 16/49 duds — 3.1× more common in winners
-- **cat theme**: 1/8 winners vs 4/49 duds — 1.5× more common in winners
-- **Paired with a stock token**: 1/8 winners vs 4/49 duds — 1.5× more common in winners
-- **hood theme**: 2/8 winners vs 13/49 duds — more common in duds
-- **Token burns in the 2 weeks before**: 0/8 winners vs 5/49 duds — more common in duds
-- **frog theme**: 0/8 winners vs 2/49 duds — more common in duds
-- **Token burns during the run** _(happens during the run — explains, can’t predict)_: 0/8 winners vs 5/49 duds — more common in duds
-- **Buyers up 50%+ week-over-week**: 0/8 winners vs 3/49 duds — more common in duds
-- **dog theme**: 0/8 winners vs 1/49 duds — more common in duds
-- **ai theme**: 0/8 winners vs 1/49 duds — more common in duds
+- **Volume already rising on the setup day**: 3/8 winners vs 3/50 duds — 6.3× more common in winners
+- **Volume explosion (3×+) during the run** _(happens during the run — explains, can’t predict)_: 8/8 winners vs 16/50 duds — 3.1× more common in winners
+- **cat theme**: 1/8 winners vs 4/50 duds — 1.6× more common in winners
+- **Paired with a stock token**: 1/8 winners vs 5/50 duds — 1.3× more common in winners
+- **hood theme**: 2/8 winners vs 13/50 duds — more common in duds
+- **Token burns in the 2 weeks before**: 0/8 winners vs 5/50 duds — more common in duds
+- **frog theme**: 0/8 winners vs 2/50 duds — more common in duds
+- **Token burns during the run** _(happens during the run — explains, can’t predict)_: 0/8 winners vs 5/50 duds — more common in duds
+- **Buyers up 50%+ week-over-week**: 0/8 winners vs 3/50 duds — more common in duds
+- **dog theme**: 0/8 winners vs 2/50 duds — more common in duds
+- **ai theme**: 0/8 winners vs 2/50 duds — more common in duds
 
 ## Winners vs duds (middle value of each group)
 - **Volume on the setup day vs its 7-day average:** winners 1.1× vs duds 0.5×
-- **7-day price range (lower = tighter base):** winners 1.31× vs duds 1.31×
-- **Drop from all-time high:** winners 98% vs duds 92%
+- **7-day price range (lower = tighter base):** winners 1.31× vs duds 1.33×
+- **Drop from all-time high:** winners 98% vs duds 93%
 - **Age:** winners 22 days vs duds 51 days
-- **Market cap:** winners $1389k vs duds $44k
+- **Market cap:** winners $1389k vs duds $45k
 
 ## Why each winner pumped
 ### $DIH — 5.5× from $11k (2026-08-13, 3x in 11 days)
@@ -66,7 +66,7 @@ Ranked by how much more often they appear in 3–10x winners than in duds:
 - During: volume exploded to 163× normal on day 2
 - Check X (verified accounts): https://x.com/search?q=%24HOOD%20filter%3Ablue_verified&f=live
 
-### $AMC — 5.3× from $4210k (2026-11-11, 3x in 26 days)
+### $AMC — 5.3× from $4213k (2026-11-11, 3x in 26 days)
 - Before: trades against a stock token
 - During: volume exploded to 42× normal on day 21
 - Check X (verified accounts): https://x.com/search?q=%24AMC%20filter%3Ablue_verified&f=live
@@ -90,9 +90,9 @@ Ranked by how much more often they appear in 3–10x winners than in duds:
 - $MARTIANS (DUD) — only 3 real buyers
 - $KARDASHEV (DUD) — only 4 real buyers
 
-## After a pump: pullback odds (from 188 past pumps)
+## After a pump: pullback odds (from 189 past pumps)
 - **+50–100% day** (56 examples): 84% pulled back 30%+ within a week · typically gave back 99% of the move (middle half: 87–117%) · low came after ~5 day(s) · 36% made a new high within 2 weeks · 39% gave back the whole move
-- **+100–200% day** (27 examples): 85% pulled back 30%+ within a week · typically gave back 101% of the move (middle half: 76–119%) · low came after ~6 day(s) · 30% made a new high within 2 weeks · 59% gave back the whole move
+- **+100–200% day** (28 examples): 86% pulled back 30%+ within a week · typically gave back 102% of the move (middle half: 77–123%) · low came after ~6 day(s) · 29% made a new high within 2 weeks · 61% gave back the whole move
 - **+200+% day** (105 examples): 89% pulled back 30%+ within a week · typically gave back 99% of the move (middle half: 83–100%) · low came after ~5 day(s) · 15% made a new high within 2 weeks · 23% gave back the whole move
 
 ## Smart wallets
@@ -102,10 +102,10 @@ No wallet showed up early in multiple real winners yet — the sample grows ever
 - $DIH: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
 - $🪶: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
 - $AMC: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
+- $AI: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
 - $STAG: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
 - $STONKBROKER: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
 - $mShare: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
 - $Monkey: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
-- $WOOD: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
 
-_Wallet history: 11 setup(s) checked · history jump worked 29× / failed 0×._
+_Wallet history: 11 setup(s) checked · history jump worked 26× / failed 0×._
