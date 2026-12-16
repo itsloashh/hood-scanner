@@ -1,11 +1,11 @@
 # Robinhood Chain — why coins pumped (3–10x)
-_Generated 2026-12-16 14:23 UTC from 220 coins._
+_Generated 2026-12-16 22:14 UTC from 220 coins._
 
 ## The base rate
-108 times a coin matched our rules — every setup found since research began, 0 new today (21+ days old, $5k–$25M, 50%+ off its high, tight base with lows holding). Charts loaded for 111 of 220 coins.
+108 times a coin matched our rules — every setup found since research began, 0 new today (21+ days old, $5k–$25M, 50%+ off its high, tight base with lows holding). Charts loaded for 113 of 220 coins.
 - **3 went 3–10x** within 30 days (our target)
 - 5 went past 10x (outliers — listed, not used to learn)
-- 21 never reached 3x
+- 25 never reached 3x
 - Community check: 47 of 53 wallet-checked setups were thrown out (fewer than 15 real buyers, or wash trading).
 
 **Hit rate on real setups: 14%** (8 wins / 58). Any parameter is only worth adding if coins with it beat this.
@@ -36,7 +36,7 @@ Ranked by how much more often they appear in 3–10x winners than in duds:
 - During: volume exploded to 18× normal on day 1
 - Check X (verified accounts): https://x.com/search?q=%24DIH%20filter%3Ablue_verified&f=live
 
-### $🪶 — 3.5× from $20k (2026-08-04, 3x in 2 days)
+### $🪶 — 3.5× from $21k (2026-08-04, 3x in 2 days)
 - Before: volume already 1.8× normal on the setup day
 - During: volume exploded to 24× normal on day 1
 - Check X (verified accounts): https://x.com/search?q=%24%F0%9F%AA%B6%20filter%3Ablue_verified&f=live
@@ -66,7 +66,7 @@ Ranked by how much more often they appear in 3–10x winners than in duds:
 - During: volume exploded to 163× normal on day 2
 - Check X (verified accounts): https://x.com/search?q=%24HOOD%20filter%3Ablue_verified&f=live
 
-### $AMC — 5.3× from $4238k (2026-11-11, 3x in 26 days)
+### $AMC — 5.3× from $4210k (2026-11-11, 3x in 26 days)
 - Before: trades against a stock token
 - During: volume exploded to 42× normal on day 21
 - Check X (verified accounts): https://x.com/search?q=%24AMC%20filter%3Ablue_verified&f=live
@@ -79,20 +79,17 @@ Ranked by how much more often they appear in 3–10x winners than in duds:
 - $darwin — 29× from $7k (2026-11-28)
 
 ## Thrown out by the community check
+- $RWM (DUD) — only 9 real buyers
+- $RWM (DUD) — only 4 real buyers
+- $RWM (DUD) — only 4 real buyers
 - $GIGATENEV (DUD) — only 3 real buyers
 - $SCALE (DUD) — only 13 real buyers
 - $SCALE (DUD) — only 10 real buyers
 - $SCALE (DUD) — only 6 real buyers
-- $VRAX (DUD) — only 1 real buyers
-- $SI (DUD) — only 1 real buyers
-- $Monkey (DUD) — only 7 real buyers
-- $Monkey (DUD) — only 14 real buyers
-- $🪶 (DUD) — only 13 real buyers
-- $MARTIANS (DUD) — only 3 real buyers
 
-## After a pump: pullback odds (from 190 past pumps)
+## After a pump: pullback odds (from 191 past pumps)
 - **+50–100% day** (56 examples): 84% pulled back 30%+ within a week · typically gave back 99% of the move (middle half: 87–117%) · low came after ~5 day(s) · 36% made a new high within 2 weeks · 39% gave back the whole move
-- **+100–200% day** (28 examples): 86% pulled back 30%+ within a week · typically gave back 102% of the move (middle half: 77–123%) · low came after ~6 day(s) · 29% made a new high within 2 weeks · 61% gave back the whole move
+- **+100–200% day** (29 examples): 83% pulled back 30%+ within a week · typically gave back 101% of the move (middle half: 76–119%) · low came after ~6 day(s) · 31% made a new high within 2 weeks · 59% gave back the whole move
 - **+200+% day** (106 examples): 89% pulled back 30%+ within a week · typically gave back 99% of the move (middle half: 79–100%) · low came after ~5 day(s) · 15% made a new high within 2 weeks · 23% gave back the whole move
 
 ## Smart wallets
@@ -102,9 +99,14 @@ No wallet showed up early in multiple real winners yet — the sample grows ever
 - $DIH: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
 - $🪶: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
 - $AMC: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
+- $AI: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
 - $STAG: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
-- $STONKBROKER: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
-- $mShare: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
-- $Monkey: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
+- $STONKBROKER: wallet history unavailable (network error for https://api.blockscout.com/4663/api/v2/tok)
+- $VRAX: wallet history unavailable (api.blockscout.com skipped for the rest of this run (kept fa)
+- $SI: wallet history unavailable (api.blockscout.com skipped for the rest of this run (kept fa)
+- $DIH: wallet history unavailable (api.blockscout.com skipped for the rest of this run (kept fa)
+- $mShare: wallet history unavailable (api.blockscout.com skipped for the rest of this run (kept fa)
+- $Monkey: wallet history unavailable (api.blockscout.com skipped for the rest of this run (kept fa)
+- $🪶: wallet history unavailable (api.blockscout.com skipped for the rest of this run (kept fa)
 
-_Wallet history: 10 setup(s) checked · history jump worked 24× / failed 0×._
+_Wallet history: 7 setup(s) checked · history jump worked 13× / failed 0×._
