@@ -527,9 +527,9 @@
    }
   },
   "0x8e62f281f282686fca6dcb39288069a93fc23f1c": {
-   "at": 1797670931504,
+   "at": 1797694352513,
    "symbol": "HOODRAT",
-   "holdersCount": 10757,
+   "holdersCount": 10760,
    "conc": {
     "top1Pct": 1.0912,
     "top10Pct": 7.464,
@@ -537,11 +537,7 @@
     "burnedPct": 0,
     "devPctOnchain": null
    },
-   "recentBurns": {
-    "count": 0,
-    "units": 0,
-    "lastTs": null
-   }
+   "recentBurns": null
   },
   "0x6511c233790ec10f7d673c64dc82c3f941d57828": {
    "at": 1797672687991,
@@ -783,15 +779,21 @@
   }
  },
  "lastRun": {
-  "at": "2026-12-19T15:01:19.679Z",
-  "targets": 4,
-  "ok": 4,
-  "failed": 0,
-  "errors": [],
+  "at": "2026-12-19T15:31:20.164Z",
+  "targets": 8,
+  "ok": 1,
+  "failed": 7,
+  "errors": [
+   "mrna: HTTP 500 for https://api.blockscout.com/4663/api/v2/tokens/0x43b07d15ce533bec5476d70c22a78a1b2b66215",
+   "BE: api.blockscout.com skipped for the rest of this run (kept failing)",
+   "gHOOD: api.blockscout.com skipped for the rest of this run (kept failing)",
+   "RIPPLES: api.blockscout.com skipped for the rest of this run (kept failing)",
+   "HEXN: api.blockscout.com skipped for the rest of this run (kept failing)"
+  ],
   "http": {
    "api.blockscout.com": {
-    "calls": 17,
-    "sec": 287
+    "calls": 5,
+    "sec": 71
    }
   }
  }
