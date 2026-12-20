@@ -1,11 +1,11 @@
 # Robinhood Chain — why coins pumped (3–10x)
-_Generated 2026-12-20 14:23 UTC from 220 coins._
+_Generated 2026-12-20 18:38 UTC from 220 coins._
 
 ## The base rate
-115 times a coin matched our rules — every setup found since research began, 0 new today (21+ days old, $5k–$25M, 50%+ off its high, tight base with lows holding). Charts loaded for 113 of 220 coins.
+115 times a coin matched our rules — every setup found since research began, 0 new today (21+ days old, $5k–$25M, 50%+ off its high, tight base with lows holding). Charts loaded for 119 of 220 coins.
 - **1 went 3–10x** within 30 days (our target)
 - 5 went past 10x (outliers — listed, not used to learn)
-- 23 never reached 3x
+- 22 never reached 3x
 - Community check: 50 of 56 wallet-checked setups were thrown out (fewer than 15 real buyers, or wash trading).
 
 **Hit rate on real setups: 13%** (8 wins / 62). Any parameter is only worth adding if coins with it beat this.
@@ -101,9 +101,8 @@ No wallet showed up early in multiple real winners yet — the sample grows ever
 ## Notes
 - $DIH: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
 - $HOOD: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
-- $AI: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
 - $STAG: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
-- $STONKBROKER: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
 - $YOLO: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
+- $mShare: couldn't reach far enough back in its trading history (even after jumping) — wallet data skipped
 
-_Wallet history: 12 setup(s) checked · history jump worked 24× / failed 0×._
+_Wallet history: 12 setup(s) checked · history jump worked 23× / failed 0×._
