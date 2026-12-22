@@ -1,28 +1,28 @@
 # Robinhood Chain — why coins pumped (3–10x)
-_Generated 2026-12-22 14:24 UTC from 220 coins._
+_Generated 2026-12-22 20:28 UTC from 220 coins._
 
 ## The base rate
-116 times a coin matched our rules — every setup found since research began, 0 new today (21+ days old, $5k–$25M, 50%+ off its high, tight base with lows holding). Charts loaded for 118 of 220 coins.
+117 times a coin matched our rules — every setup found since research began, 1 new today (21+ days old, $5k–$25M, 50%+ off its high, tight base with lows holding). Charts loaded for 116 of 220 coins.
 - **1 went 3–10x** within 30 days (our target)
 - 5 went past 10x (outliers — listed, not used to learn)
 - 24 never reached 3x
 - Community check: 51 of 57 wallet-checked setups were thrown out (fewer than 15 real buyers, or wash trading).
 
-**Hit rate on real setups: 13%** (8 wins / 62). Any parameter is only worth adding if coins with it beat this.
+**Hit rate on real setups: 13%** (8 wins / 63). Any parameter is only worth adding if coins with it beat this.
 
 ## Which signals showed up before winners
 Ranked by how much more often they appear in 3–10x winners than in duds:
-- **Volume already rising on the setup day**: 3/8 winners vs 3/54 duds — 6.8× more common in winners
-- **Volume explosion (3×+) during the run** _(happens during the run — explains, can’t predict)_: 8/8 winners vs 17/54 duds — 3.2× more common in winners
-- **cat theme**: 1/8 winners vs 4/54 duds — 1.7× more common in winners
-- **Paired with a stock token**: 1/8 winners vs 5/54 duds — 1.4× more common in winners
-- **hood theme**: 2/8 winners vs 16/54 duds — more common in duds
-- **Token burns in the 2 weeks before**: 0/8 winners vs 5/54 duds — more common in duds
-- **frog theme**: 0/8 winners vs 2/54 duds — more common in duds
-- **Token burns during the run** _(happens during the run — explains, can’t predict)_: 0/8 winners vs 5/54 duds — more common in duds
-- **Buyers up 50%+ week-over-week**: 0/8 winners vs 3/54 duds — more common in duds
-- **dog theme**: 0/8 winners vs 2/54 duds — more common in duds
-- **ai theme**: 0/8 winners vs 2/54 duds — more common in duds
+- **Volume already rising on the setup day**: 3/8 winners vs 3/55 duds — 6.9× more common in winners
+- **Volume explosion (3×+) during the run** _(happens during the run — explains, can’t predict)_: 8/8 winners vs 17/55 duds — 3.2× more common in winners
+- **cat theme**: 1/8 winners vs 4/55 duds — 1.7× more common in winners
+- **Paired with a stock token**: 1/8 winners vs 6/55 duds — 1.1× more common in winners
+- **hood theme**: 2/8 winners vs 16/55 duds — more common in duds
+- **Token burns in the 2 weeks before**: 0/8 winners vs 5/55 duds — more common in duds
+- **frog theme**: 0/8 winners vs 2/55 duds — more common in duds
+- **Token burns during the run** _(happens during the run — explains, can’t predict)_: 0/8 winners vs 5/55 duds — more common in duds
+- **Buyers up 50%+ week-over-week**: 0/8 winners vs 3/55 duds — more common in duds
+- **dog theme**: 0/8 winners vs 3/55 duds — more common in duds
+- **ai theme**: 0/8 winners vs 3/55 duds — more common in duds
 
 ## Winners vs duds (middle value of each group)
 - **Volume on the setup day vs its 7-day average:** winners 1.1× vs duds 0.5×
