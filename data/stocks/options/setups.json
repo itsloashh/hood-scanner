@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T23:00:26Z",
+ "updated": "2026-12-22T21:18:37Z",
  "rate": 0.0414,
  "config": {
   "min_score": 60,
@@ -54,15 +54,15 @@
    "why": "no chain / no 30\u201360 day expiry"
   },
   {
-   "ticker": "TGT",
+   "ticker": "UPBD",
+   "why": "no chain / no 30\u201360 day expiry"
+  },
+  {
+   "ticker": "ALV",
    "why": "no chain / no 30\u201360 day expiry"
   },
   {
    "ticker": "GPI",
-   "why": "no chain / no 30\u201360 day expiry"
-  },
-  {
-   "ticker": "UPBD",
    "why": "no chain / no 30\u201360 day expiry"
   },
   {
@@ -74,11 +74,11 @@
    "why": "no chain / no 30\u201360 day expiry"
   },
   {
-   "ticker": "AEO",
+   "ticker": "TGT",
    "why": "no chain / no 30\u201360 day expiry"
   },
   {
-   "ticker": "ALV",
+   "ticker": "AEO",
    "why": "no chain / no 30\u201360 day expiry"
   },
   {
@@ -102,19 +102,11 @@
    "why": "no chain / no 30\u201360 day expiry"
   },
   {
-   "ticker": "QNST",
-   "why": "no chain / no 30\u201360 day expiry"
-  },
-  {
    "ticker": "OPCH",
    "why": "no chain / no 30\u201360 day expiry"
   },
   {
    "ticker": "KMT",
-   "why": "no chain / no 30\u201360 day expiry"
-  },
-  {
-   "ticker": "BAH",
    "why": "no chain / no 30\u201360 day expiry"
   },
   {
@@ -139,6 +131,10 @@
   },
   {
    "ticker": "DG",
+   "why": "no chain / no 30\u201360 day expiry"
+  },
+  {
+   "ticker": "EPAM",
    "why": "no chain / no 30\u201360 day expiry"
   },
   {
@@ -198,6 +194,10 @@
    "why": "no chain / no 30\u201360 day expiry"
   },
   {
+   "ticker": "CRI",
+   "why": "no chain / no 30\u201360 day expiry"
+  },
+  {
    "ticker": "MNR",
    "why": "no chain / no 30\u201360 day expiry"
   },
@@ -214,15 +214,15 @@
    "why": "no chain / no 30\u201360 day expiry"
   },
   {
+   "ticker": "ESTC",
+   "why": "no chain / no 30\u201360 day expiry"
+  },
+  {
    "ticker": "OTIS",
    "why": "no chain / no 30\u201360 day expiry"
   },
   {
-   "ticker": "HEI-A",
-   "why": "no chain / no 30\u201360 day expiry"
-  },
-  {
-   "ticker": "ADUS",
+   "ticker": "GEHC",
    "why": "no chain / no 30\u201360 day expiry"
   },
   {
@@ -239,6 +239,10 @@
   },
   {
    "ticker": "MU",
+   "why": "no chain / no 30\u201360 day expiry"
+  },
+  {
+   "ticker": "BRBR",
    "why": "no chain / no 30\u201360 day expiry"
   },
   {
@@ -262,10 +266,6 @@
    "why": "no chain / no 30\u201360 day expiry"
   },
   {
-   "ticker": "EPAM",
-   "why": "no chain / no 30\u201360 day expiry"
-  },
-  {
    "ticker": "STRL",
    "why": "no chain / no 30\u201360 day expiry"
   },
@@ -274,11 +274,11 @@
    "why": "no chain / no 30\u201360 day expiry"
   },
   {
-   "ticker": "EXEL",
+   "ticker": "QNST",
    "why": "no chain / no 30\u201360 day expiry"
   },
   {
-   "ticker": "HL",
+   "ticker": "BA",
    "why": "no chain / no 30\u201360 day expiry"
   }
  ],
@@ -306,14 +306,18 @@
   "skipped": [
    {
     "ticker": "SO",
-    "why": "not lagging its sector enough (+3 pts over 3 months)"
+    "why": "not in a downtrend (price < 50-day < 200-day)"
    },
    {
     "ticker": "ETR",
-    "why": "not lagging its sector enough (-2 pts over 3 months)"
+    "why": "not lagging its sector enough (-3 pts over 3 months)"
    },
    {
     "ticker": "VTR",
+    "why": "not in a downtrend (price < 50-day < 200-day)"
+   },
+   {
+    "ticker": "F",
     "why": "not in a downtrend (price < 50-day < 200-day)"
    },
    {
@@ -322,10 +326,6 @@
    },
    {
     "ticker": "STRC",
-    "why": "not in a downtrend (price < 50-day < 200-day)"
-   },
-   {
-    "ticker": "STRF",
     "why": "not in a downtrend (price < 50-day < 200-day)"
    },
    {
@@ -338,7 +338,7 @@
    },
    {
     "ticker": "CNP",
-    "why": "not lagging its sector enough (-1 pts over 3 months)"
+    "why": "not lagging its sector enough (-0 pts over 3 months)"
    },
    {
     "ticker": "ECHO",
@@ -350,7 +350,7 @@
    },
    {
     "ticker": "CRWV",
-    "why": "up 17% in 5 sessions (squeeze guard)"
+    "why": "not in a downtrend (price < 50-day < 200-day)"
    },
    {
     "ticker": "EVRG",
@@ -413,12 +413,8 @@
     "why": "not in a downtrend (price < 50-day < 200-day)"
    },
    {
-    "ticker": "BMNR",
-    "why": "short-side reward/risk to TP1 under 1.2"
-   },
-   {
     "ticker": "IDA",
-    "why": "not lagging its sector enough (-1 pts over 3 months)"
+    "why": "not lagging its sector enough (-2 pts over 3 months)"
    },
    {
     "ticker": "SMMT",
@@ -449,6 +445,10 @@
     "why": "not in a downtrend (price < 50-day < 200-day)"
    },
    {
+    "ticker": "GLXY",
+    "why": "up 17% in 5 sessions (squeeze guard)"
+   },
+   {
     "ticker": "ORKA",
     "why": "not in a downtrend (price < 50-day < 200-day)"
    },
@@ -477,16 +477,16 @@
     "why": "not in a downtrend (price < 50-day < 200-day)"
    },
    {
+    "ticker": "WULF",
+    "why": "up 19% in 5 sessions (squeeze guard)"
+   },
+   {
     "ticker": "ERAS",
     "why": "not in a downtrend (price < 50-day < 200-day)"
    },
    {
     "ticker": "DNTH",
     "why": "not in a downtrend (price < 50-day < 200-day)"
-   },
-   {
-    "ticker": "COGT",
-    "why": "short-side reward/risk to TP1 under 1.2"
    },
    {
     "ticker": "BWIN",
@@ -503,6 +503,10 @@
    {
     "ticker": "HTFL",
     "why": "not in a downtrend (price < 50-day < 200-day)"
+   },
+   {
+    "ticker": "OKLO",
+    "why": "up 19% in 5 sessions (squeeze guard)"
    },
    {
     "ticker": "DFTX",
@@ -545,11 +549,11 @@
     "why": "not in a downtrend (price < 50-day < 200-day)"
    },
    {
-    "ticker": "VKTX",
+    "ticker": "WBI",
     "why": "not in a downtrend (price < 50-day < 200-day)"
    },
    {
-    "ticker": "WBI",
+    "ticker": "FLY",
     "why": "not in a downtrend (price < 50-day < 200-day)"
    },
    {
@@ -570,11 +574,15 @@
    },
    {
     "ticker": "BANC-PF",
-    "why": "not lagging its sector enough (+3 pts over 3 months)"
+    "why": "not in a downtrend (price < 50-day < 200-day)"
    },
    {
     "ticker": "MBX",
     "why": "not in a downtrend (price < 50-day < 200-day)"
+   },
+   {
+    "ticker": "WTTR",
+    "why": "short-side reward/risk to TP1 under 1.2"
    },
    {
     "ticker": "SAM",
@@ -601,10 +609,6 @@
     "why": "not in a downtrend (price < 50-day < 200-day)"
    },
    {
-    "ticker": "VERA",
-    "why": "not in a downtrend (price < 50-day < 200-day)"
-   },
-   {
     "ticker": "REPL",
     "why": "not in a downtrend (price < 50-day < 200-day)"
    },
@@ -618,10 +622,6 @@
    },
    {
     "ticker": "SDGR",
-    "why": "not in a downtrend (price < 50-day < 200-day)"
-   },
-   {
-    "ticker": "MAZE",
     "why": "not in a downtrend (price < 50-day < 200-day)"
    }
   ],
