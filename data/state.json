@@ -13004,10 +13004,10 @@
   }
  ],
  "lastDigest": "2026-10-17",
- "runs": 6570,
+ "runs": 6571,
  "lastRun": {
-  "at": "2026-12-25T08:31:41.073Z",
-  "scanned": 340,
+  "at": "2026-12-25T08:46:34.403Z",
+  "scanned": 367,
   "quickPass": 43,
   "deepPass": 4,
   "buy": 0,
@@ -13020,25 +13020,25 @@
   "universe": 240,
   "watchlist": 51,
   "topCuts": {
-   "too few buyers 24h": 234,
+   "too few buyers 24h": 235,
+   "liquidity too thin": 220,
    "almost no sellers (honeypot risk)": 208,
-   "liquidity too thin": 201,
-   "younger than 21d": 105,
-   "mcap under min (dead)": 68,
-   "copycat ticker": 50,
-   "mcap over max": 34,
-   "already pumping": 8
+   "younger than 21d": 129,
+   "mcap under min (dead)": 80,
+   "copycat ticker": 54,
+   "mcap over max": 37,
+   "already pumping": 17
   },
   "holderData": {
    "blockscout": 0,
    "cached": 0,
-   "estimate": 0,
+   "estimate": 4,
    "none": 0,
-   "holdersJob": 25
+   "holdersJob": 21
   },
   "cacheHits": {
-   "info": 24,
-   "chart": 11
+   "info": 25,
+   "chart": 12
   },
   "ignitionSource": {
    "dexpaprika": 0,
@@ -13046,11 +13046,11 @@
   },
   "http": {
    "geckoterminal": {
-    "calls": 49,
-    "sec": 13,
-    "waitSec": 293,
-    "backoffSec": 147,
-    "r429": 16
+    "calls": 38,
+    "sec": 11,
+    "waitSec": 210,
+    "backoffSec": 86,
+    "r429": 10
    },
    "dexpaprika": {
     "calls": 6,
@@ -13061,11 +13061,11 @@
    }
   },
   "phases": {
-   "discover+lists": 213,
-   "paper+wallets": 19,
-   "deepChecks": 134,
+   "discover+lists": 214,
+   "paper+wallets": 9,
+   "deepChecks": 0,
    "pumps": 0,
-   "ignition": 86
+   "ignition": 85
   },
   "scorecard": {
    "buy/quality": {
@@ -13076,7 +13076,7 @@
     "open": 3,
     "hit2x": 2,
     "winRate": 0.05555555555555555,
-    "avgPeakX": 1.3119136835593208
+    "avgPeakX": 1.3120602435410942
    },
    "watch/quality": {
     "n": 23,
@@ -13086,7 +13086,7 @@
     "open": 8,
     "hit2x": 2,
     "winRate": 0.06666666666666667,
-    "avgPeakX": 1.3362339152448723
+    "avgPeakX": 1.3363235900638144
    },
    "watch/micro": {
     "n": 10,
@@ -13150,24 +13150,20 @@
    }
   },
   "eth": {
-   "price": 1563.32,
-   "h6": 0.17236628797343556,
-   "h24": 2.2586489969191215,
-   "d7": 8.506621505316625,
+   "price": 1564.07,
+   "h6": 0.1684342658059057,
+   "h24": 2.3077074025863675,
+   "d7": 8.570734416215476,
    "trend": "strong"
   },
   "httpErrors": {
-   "api.geckoterminal.com": {
-    "count": 1,
-    "last": "HTTP 429"
-   },
    "api.dexpaprika.com": {
     "count": 6,
     "last": "HTTP 402"
    }
   },
   "outOfTime": false,
-  "seconds": 453,
+  "seconds": 307,
   "blockscout": {
    "key": true,
    "calls": 0
@@ -13176,10 +13172,10 @@
   "knownTickers": 315,
   "catalysts": 0,
   "wallets": {
-   "tracked": 6003,
+   "tracked": 6000,
    "smart": 7,
    "seeded": 0,
-   "tradePulls": 4
+   "tradePulls": 0
   }
  },
  "watchAlerts": {
@@ -13238,217 +13234,217 @@
   "0xd5f3879160bc7c32ebb4dc785f8a4f505888de68": {
    "pool": "0x8493982435e4273028008cd181c84c0d6a548f96792fdb5acddcbb6a8c82d305",
    "symbol": "QQQ",
-   "at": 1798187501073
+   "at": 1798188394403
   },
   "0x12f190a9f9d7d37a250758b26824b97ce941bf54": {
    "pool": "0x68beff3b4270ffbbb78a48d7670648909b9de6736456b0f450fee242e1d10a8b",
    "symbol": "AMZN",
-   "at": 1798187501073
+   "at": 1798188394403
   },
   "0xb0007d59fe4050a1636c2fa19038973d16481337": {
    "pool": "0x41e8c3ce4c5da156c67a7706b8970fe2341f344a205392c3e9e8da679b62f5ad",
    "symbol": "RYFT",
-   "at": 1798187501073
+   "at": 1798188394403
   },
   "0xc72b96e0e48ecd4dc75e1e45396e26300bc39681": {
    "pool": "0x7fb585f108d921de3b197cf7e26b5aebc96b035fec13f972b868e008ea062394",
    "symbol": "INTC",
-   "at": 1798187501073
+   "at": 1798188394403
   },
   "0x58ffe4a942d3885baa22d7520691f611ef09e7aa": {
    "pool": "0x4c862e5846659b086fe73896bbb9058513417e4e6938a1be93aeb7a768fa5754",
    "symbol": "TSM",
-   "at": 1798187501073
+   "at": 1798188394403
   },
   "0xe93237c50d904957cf27e7b1133b510c669c2e74": {
    "pool": "0x18074ca08154f613c70444ef22793ff1875e9bdc92bab25a5ee0f39107c77258",
    "symbol": "MSFT",
-   "at": 1798187501073
+   "at": 1798188394403
   },
   "0x5ab3d4c385b400f3abb49e80de2faf6a88a7b691": {
    "pool": "0x77f0e97f94b742b7c2046efb6675eb9583a31b36316c8b7b070d0d04f11aa7b2",
    "symbol": "FLOCK",
-   "at": 1798187501073
+   "at": 1798188394403
   },
   "0x894e1ec2d74ffe5aef8dc8a9e84686accb964f2a": {
    "pool": "0xb8d9b6b622bb03dd06d95790553f327710a73d85d845a59fa9e652638ca96ae6",
    "symbol": "PLTR",
-   "at": 1798187501073
+   "at": 1798188394403
   },
   "0x56910d4409f3a0c78c64dd8d0545ff0705389870": {
    "pool": "0xd29893ffac8b29ec4db2cfe0cdb3fe1377c028ff",
    "symbol": "Index",
-   "at": 1798187501073
+   "at": 1798188394403
   },
   "0x7fe995a80075df3dc8ae11a9b82c7fe4202cd87f": {
    "pool": "0x2b0d0183d017c58b924401ca8ac362f6e01f0e9e",
    "symbol": "HMM",
-   "at": 1798187501073
+   "at": 1798188394403
   },
   "0x6330d8c3178a418788df01a47479c0ce7ccf450b": {
    "pool": "0x6707aeac7d0e519b083219d27bb427364363183a",
    "symbol": "COIN",
-   "at": 1798187501073
+   "at": 1798188394403
   },
   "0x86923f96303d656e4aa86d9d42d1e57ad2023fdc": {
    "pool": "0xe6e17efdbdd916526293cf1b509171be4ffb04f47c4a5fe1a7367acdaa6ffd82",
    "symbol": "AMD",
-   "at": 1798187501073
+   "at": 1798188394403
   },
   "0x168661c52e5922288dfb2b3f323b6cf90eb21e18": {
    "pool": "0xa6975f4720a95aa9cdfa9b010a065b0e941534c93f9fa708104c08f0ac029ca0",
    "symbol": "STRATEGY",
-   "at": 1798187501073
+   "at": 1798188394403
   },
   "0xff080c8ce2e5feadaca0da81314ae59d232d4afd": {
    "pool": "0xc9dff44f8d08713e07daf8efab6f533cc182f7e2f2f29429a983ab6604b270b1",
    "symbol": "MU",
-   "at": 1798187501073
+   "at": 1798188394403
   },
   "0x411efb0e7f985935daec3d4c3ebaea0d0ad7d89f": {
    "pool": "0x48abc7052509caf820c4c22559f08381f9afd823",
    "symbol": "SLV",
-   "at": 1798187501073
+   "at": 1798188394403
   },
   "0x07ebb29a38fbcb41563817e5e19f2cec619c90d2": {
    "pool": "0x06e308b77bdafd691d179645296ce8c40e33c6af4a879a913efc7eedc402581c",
    "symbol": "BUN",
-   "at": 1798187501073
+   "at": 1798188394403
   },
   "0x43b07d15ce533bec5476d70c22a78a1b2b662155": {
    "pool": "0xb40196272a6d2eb5edf6d93bc4dc39856ad95e0e",
    "symbol": "mrna",
-   "at": 1798187501073
+   "at": 1798188394403
   },
   "0x7dbf38976f6d3b9c529e7d9484a71898b409ee6a": {
    "pool": "0x6538e2c223ed70228114983afecbe5e69fe627e2fafdf367bdd6bdeff2ad391f",
    "symbol": "ZZZ",
-   "at": 1798187501073
+   "at": 1798188394403
   },
   "0x322f0929c4625ed5bad873c95208d54e1c003b2d": {
    "pool": "0x3ea70ce0b34473692549f97e630a1d82dc05cea94fa55f81b50f10c8c6d8186f",
    "symbol": "TSLA",
-   "at": 1798187501073
+   "at": 1798188394403
   },
   "0xe934e36a439c94017b64a3fece66af12099abf50": {
    "pool": "0xd33c8fd38b06e989cdbd4dffdefab71c4bdd415b24964c8d69e38ff35b068f92",
    "symbol": "STONKBROKER",
-   "at": 1798187501073
+   "at": 1798188394403
   },
   "0x45242320dbb855eea8fd36804c6487e10e97fcf9": {
    "pool": "0x237609918f330add285b8bc5f8f2922283d1c4c5",
    "symbol": "TENDIES",
-   "at": 1798187501073
+   "at": 1798188394403
   },
   "0xe83c85e1ead16fcfe85401e2b337fb4fb5b5cc96": {
    "pool": "0x0785dca2d20352f173f88dd63a0d052ce017a7ba729f5d2a78fdb77a535f7195",
    "symbol": "AUTONOMO",
-   "at": 1798187501073
+   "at": 1798188394403
   },
   "0x2eb2849cde7957b86d0dfd4b59e450a9f9d15559": {
    "pool": "0x42ce003822cbaa9eb94e9e07ef8d988e5a998ded86b189fd4f3e25b68f001d01",
    "symbol": "GH0ST",
-   "at": 1798187501073
+   "at": 1798188394403
   },
   "0x822cc93ffd030293e9842c30bbd678f530701867": {
    "pool": "0x1bad145c8f06444e0df81c28257cd20231bd1f16",
    "symbol": "BE",
-   "at": 1798187501073
+   "at": 1798188394403
   },
   "0xdf0992e440dd0be65bd8439b609d6d4366bf1cb5": {
    "pool": "0x654e4143e82a5824445ade0824351c2a9acd95a8",
    "symbol": "CRCL",
-   "at": 1798187501073
+   "at": 1798188394403
   },
   "0x156e175dd063a8ce274c50654ef40e0032b3fbcf": {
    "pool": "0x5b7c404f1d7d77f9f3885ab13d7764f8a173028c",
    "symbol": "AVGO",
-   "at": 1798187501073
+   "at": 1798188394403
   },
   "0x8650b622ba084ee0d570baa3c66da9f541761e18": {
    "pool": "0x01ab11ce086d348bd36564f650f5e7424294b6fe64158f148dea0bf5d7a58f93",
    "symbol": "BOB",
-   "at": 1798187501073
+   "at": 1798188394403
   },
   "0xedbf91223639800bcd5756815caf908df3b890be": {
    "pool": "0xff7b3bd2db34d9ed8160e6dedf1d448777abaa1fa6fc8a31144930a1a656fd92",
    "symbol": "PRIORS",
-   "at": 1798187501073
+   "at": 1798188394403
   },
   "0x6511c233790ec10f7d673c64dc82c3f941d57828": {
    "pool": "0xdb324dde34ef01debe23f8f8ab4bb6053154b5dea8646dec9d8ea65e414fad59",
    "symbol": "OAK",
-   "at": 1798187501073
+   "at": 1798188394403
   },
   "0x19f862c0cf83a9f65b19c37fd1f4fd5bacb097ae": {
    "pool": "0x2e3d2bdc4a6e048baef175c04deb6e18d33662e5",
    "symbol": "COOPER",
-   "at": 1798187501073
+   "at": 1798188394403
   },
   "0x2e0847e8910a9732eb3fb1bb4b70a580adad4fe3": {
    "pool": "0x6d0f67069596c7ef9d1ce6981c1b6dbcd9a91b0c5393aebe9dd07c35e412df30",
    "symbol": "GOOGL",
-   "at": 1798187501073
+   "at": 1798188394403
   },
   "0xdafaa1ed0b9f5746a0cfa2be80371cf06a986977": {
    "pool": "0x3dde2e2ca95e3b2f1593796482e5871dd64919ddf844d306cd9af6a68b7a2b1f",
    "symbol": "UPOCH",
-   "at": 1798187501073
+   "at": 1798188394403
   },
   "0xc0d6457c16cc70d6790dd43521c899c87ce02f35": {
    "pool": "0x09b8de3ded768478376d98fbbe80d09ae8e6cd3c",
    "symbol": "META",
-   "at": 1798187501073
+   "at": 1798188394403
   },
   "0x1b0e319c6a659f002271b69db8a7df2f911c153e": {
    "pool": "0xe9713f453adb9245b19559790c96f470a18f2fdf",
    "symbol": "GME",
-   "at": 1798187501073
+   "at": 1798188394403
   },
   "0x5be5b092ad0d1f0c81f394f0e00086196115779c": {
    "pool": "0x34ed7ad6ea9677fe43435ece8802d14c252f1eac613f15dceaf16ea732846989",
    "symbol": "gHOOD",
-   "at": 1798187501073
+   "at": 1798188394403
   },
   "0x500a02a20b0b0a3f3efccfc0559543f5743bd1c4": {
    "pool": "0x336ff94eba8a6ddc6b022e90fbe04cab9376fd68bab5b120810076a8555334c2",
    "symbol": "O",
-   "at": 1798187501073
+   "at": 1798188394403
   },
   "0x302dacc52492095fb054937112a5aac4617ecfb3": {
    "pool": "0x8e408b74b9a9be6b78190714a7a74d03c9b78d05f0892fc5119ad32b5b7d7394",
    "symbol": "WALV",
-   "at": 1798187501073
+   "at": 1798188394403
   },
   "0x8e62f281f282686fca6dcb39288069a93fc23f1c": {
    "pool": "0x451c0da3b774045a822a129eedcc5c667dcbfdd8",
    "symbol": "HOODRAT",
-   "at": 1798187501073
+   "at": 1798188394403
   },
   "0xc465130ac047cc363d3839b4de1c8f35cf8ae9fd": {
    "pool": "0x5394735ca0f081b9e17cdaf0b4c492daed942a3494f5cad2c5379fe341b81109",
    "symbol": "RIPPLES",
-   "at": 1798187501073
+   "at": 1798188394403
   },
   "0xfe09fb328be1c286b4f597ed34764b7472ae72c5": {
    "pool": "0x9fc198dc34217e98cd95d0fb93641810182ae002226d2d9701b57680d552374c",
    "symbol": "OPENAIx1L",
-   "at": 1798187501073
+   "at": 1798188394403
   },
   "0xfde368debe9e80f80785064a65719cec1f809dec": {
    "pool": "0xc7b8d8176ec8bd0658e4c2b6f8e269bcd7b1b444bc2b1e68b653e128481f6454",
    "symbol": "PEPONS",
-   "at": 1798187501073
+   "at": 1798188394403
   },
   "0x96765066f6a040a21eb027167d2315b707c82633": {
    "pool": "0xfbd1b5e73760b59b65c63cf8214bfd96eb4f4870",
    "symbol": "RVH",
-   "at": 1798187501073
+   "at": 1798188394403
   },
   "0x878fbde429e1b21522735ed9dcf25e752a119284": {
    "pool": "0x033ce00a47632145ae3eb147b8f58dcf57bf8f6de6bcd1045076ba6fdb93027f",
    "symbol": "AGENT CITY",
-   "at": 1798187501073
+   "at": 1798188394403
   },
   "0x5d6ef090a1461b11c9427ac319260122d1c61e18": {
    "pool": "0xc39187cec78a076c41a4085598b4cc05be2ed9b04a3443167471fa0fc4984188",
@@ -13734,37 +13730,6 @@
   ]
  },
  "funnel24h": [
-  {
-   "t": 1798101989094,
-   "scanned": 359,
-   "quickPass": 42,
-   "deepPass": 6,
-   "reasons": {
-    "mcap over max": 26,
-    "liquidity too thin": 212,
-    "younger than 21d": 124,
-    "copycat ticker": 47,
-    "already pumping": 25,
-    "mcap under min (dead)": 75,
-    "flagged suspicious on GeckoTerminal": 6,
-    "too few buyers 24h": 233,
-    "quality lane: liquidity under $100k": 3,
-    "almost no sellers (honeypot risk)": 213,
-    "top wallet too big": 6,
-    "quality lane: only 6% off its high (want 50–90%)": 1,
-    "quality lane: only 1% off its high (want 50–90%)": 1,
-    "quality lane: only 20% off its high (want 50–90%)": 2,
-    "quality lane: only 28% off its high (want 50–90%)": 2,
-    "top 10 wallets too concentrated": 1,
-    "quality lane: only 13% off its high (want 50–90%)": 1,
-    "quality lane: under 5,000 holders": 2,
-    "quality lane: only 29% off its high (want 50–90%)": 1,
-    "quality lane: only 24% off its high (want 50–90%)": 1,
-    "quality lane: only 50% off its high (want 50–90%)": 1,
-    "quality lane: 90% off its high — too broken (want 50–90%)": 1,
-    "no socials linked": 1
-   }
-  },
   {
    "t": 1798102890224,
    "scanned": 359,
@@ -16700,6 +16665,35 @@
     "quality lane: 91% off its high — too broken (want 50–90%)": 1,
     "quality lane: only 30% off its high (want 50–90%)": 1
    }
+  },
+  {
+   "t": 1798188394403,
+   "scanned": 367,
+   "quickPass": 43,
+   "deepPass": 4,
+   "reasons": {
+    "mcap over max": 37,
+    "younger than 21d": 129,
+    "liquidity too thin": 220,
+    "copycat ticker": 54,
+    "too few buyers 24h": 235,
+    "mcap under min (dead)": 80,
+    "flagged suspicious on GeckoTerminal": 5,
+    "almost no sellers (honeypot risk)": 208,
+    "already pumping": 17,
+    "quality lane: liquidity under $100k": 2,
+    "top wallet too big": 7,
+    "quality lane: under 5,000 holders": 4,
+    "no socials linked": 2,
+    "top 10 wallets too concentrated": 4,
+    "quality lane: only 29% off its high (want 50–90%)": 2,
+    "quality lane: only 20% off its high (want 50–90%)": 1,
+    "quality lane: only 13% off its high (want 50–90%)": 1,
+    "quality lane: only 6% off its high (want 50–90%)": 1,
+    "quality lane: only 21% off its high (want 50–90%)": 1,
+    "quality lane: 91% off its high — too broken (want 50–90%)": 1,
+    "quality lane: only 30% off its high (want 50–90%)": 1
+   }
   }
  ],
  "universe": {
@@ -17976,12 +17970,12 @@
    "pool": "0x237609918f330add285b8bc5f8f2922283d1c4c5",
    "symbol": "TENDIES",
    "lane": "quality",
-   "at": 1798187501073,
+   "at": 1798188394403,
    "baseHigh": 0.003868125774836689,
    "baseHourVol": 1970.5296005968485,
-   "drawdownPct": 69.07531546899962,
+   "drawdownPct": 68.3760507193297,
    "volTrend": 0.38661831190814594,
-   "score": 74,
+   "score": 75,
    "type": "quiet",
    "kind": "utility"
   },
@@ -32180,7 +32174,7 @@
    },
    "peakX": 1.5027611431805619,
    "lowX": 0.5522263771535496,
-   "lastX": 1.2571682565066056,
+   "lastX": 1.2855951736930307,
    "outcome": null
   },
   {
@@ -32226,7 +32220,7 @@
    },
    "peakX": 1.6076251289424721,
    "lowX": 0.5907612163154264,
-   "lastX": 1.3448945560245817,
+   "lastX": 1.375305128333193,
    "outcome": null
   },
   {
@@ -32435,7 +32429,7 @@
    "pool": "0xdb324dde34ef01debe23f8f8ab4bb6053154b5dea8646dec9d8ea65e414fad59",
    "peakX": 1.2418880260370286,
    "lowX": 0.6224371733879153,
-   "lastX": 0.8391244186844775,
+   "lastX": 0.8440246063036744,
    "outcome": null
   },
   {
@@ -32499,7 +32493,7 @@
    },
    "peakX": 1.2183222187854814,
    "lowX": 0.7214045542835426,
-   "lastX": 0.753767128490659,
+   "lastX": 0.7598591900757997,
    "outcome": null
   },
   {
@@ -32540,7 +32534,7 @@
    },
    "peakX": 1.1256982651397829,
    "lowX": 0.897819721911792,
-   "lastX": 1.097880688433245,
+   "lastX": 1.100281575216813,
    "outcome": null
   },
   {
@@ -32599,7 +32593,7 @@
    },
    "peakX": 1.9288058199656453,
    "lowX": 0.8269580498030222,
-   "lastX": 1.0470534769028912,
+   "lastX": 1.1376108584991118,
    "outcome": null
   },
   {
@@ -32691,7 +32685,7 @@
    },
    "peakX": 1.2626873422671945,
    "lowX": 0.9898829540417611,
-   "lastX": 1.2521379256746736,
+   "lastX": 1.2439468145311359,
    "outcome": null
   },
   {
@@ -32800,7 +32794,7 @@
    "pool": "0x0785dca2d20352f173f88dd63a0d052ce017a7ba729f5d2a78fdb77a535f7195",
    "peakX": 1.9301243741466338,
    "lowX": 0.8822096671474413,
-   "lastX": 1.0477692548860338,
+   "lastX": 1.1383885425657427,
    "outcome": null
   },
   {
@@ -32817,7 +32811,7 @@
    "pool": "0xbfeb2e8adc8ad18878cb4c625e24030b9671e44d",
    "peakX": 1.090604373585845,
    "lowX": 0.8991376586931716,
-   "lastX": 1.0636540159649754,
+   "lastX": 1.0659800545738367,
    "outcome": null
   },
   {
@@ -32861,9 +32855,9 @@
     },
     "scalp": null
    },
-   "peakX": 1.2460055932194394,
+   "peakX": 1.2480681140551073,
    "lowX": 0.9039753527568722,
-   "lastX": 1.2451342834053383,
+   "lastX": 1.2480681140551073,
    "outcome": null
   },
   {
@@ -32878,9 +32872,9 @@
    "price": 138.175624226707,
    "mcap": 666598,
    "pool": "0x0d662a58507a46cd6a22632228306dc0d9c26f5fce90c37ced3b8358db33deb3",
-   "peakX": 1.1154031316632398,
+   "peakX": 1.1172494654291103,
    "lowX": 0.809223445623668,
-   "lastX": 1.114623149855304,
+   "lastX": 1.1172494654291103,
    "outcome": null
   },
   {
@@ -32967,7 +32961,7 @@
    },
    "peakX": 1.269175549020212,
    "lowX": 0.6361137435120432,
-   "lastX": 0.8575621734421839,
+   "lastX": 0.8625700309796642,
    "outcome": null
   },
   {
@@ -33013,7 +33007,7 @@
    },
    "peakX": 1.2580635797949187,
    "lowX": 0.7552577934479308,
-   "lastX": 0.8723689800501896,
+   "lastX": 0.8488944670996107,
    "outcome": null
   },
   {
@@ -33092,9 +33086,9 @@
    "price": 93.3926352514614,
    "mcap": 2432032,
    "pool": "0x6707aeac7d0e519b083219d27bb427364363183a",
-   "peakX": 1.1010804035412725,
+   "peakX": 1.1023118293926404,
    "lowX": 0.9084213125638441,
-   "lastX": 1.0989170032509823,
+   "lastX": 1.1023118293926404,
    "outcome": null
   },
   {
@@ -33346,8 +33340,8 @@
     "scalp": null
    },
    "peakX": 1.0511183540668076,
-   "lowX": 0.7158011613182906,
-   "lastX": 0.7288686050340732,
+   "lowX": 0.709255533158044,
+   "lastX": 0.709255533158044,
    "outcome": null
   },
   {
@@ -33562,10 +33556,10 @@
   "0x60fa6d6636cc006dd04bdf4b8f4b9a293b5ec7d8": 1798141583674
  },
  "eth": {
-  "price": 1563.32,
-  "h6": 0.17236628797343556,
-  "h24": 2.2586489969191215,
-  "d7": 8.506621505316625,
+  "price": 1564.07,
+  "h6": 0.1684342658059057,
+  "h24": 2.3077074025863675,
+  "d7": 8.570734416215476,
   "trend": "strong"
  },
  "ethHistory": [
@@ -35048,6 +35042,10 @@
   [
    1798186582941,
    1563.32
+  ],
+  [
+   1798188394403,
+   1564.07
   ]
  ],
  "called": {
@@ -35080,7 +35078,7 @@
    "active": true,
    "milestones": {},
    "buyNotified": true,
-   "lastSeenAt": 1798187501073
+   "lastSeenAt": 1798188394403
   },
   "0xe934e36a439c94017b64a3fece66af12099abf50": {
    "symbol": "STONKBROKER",
@@ -35102,7 +35100,7 @@
    "firstPrice": 0.00443934000474481,
    "milestones": {},
    "lastSentAt": 1796256076359,
-   "lastSeenAt": 1798187501073,
+   "lastSeenAt": 1798188394403,
    "lastScore": 75,
    "lastTier": "watch",
    "lastPrice": 0.00276495384495841,
@@ -35148,7 +35146,7 @@
    "firstPrice": 64.7441426073613,
    "milestones": {},
    "lastSentAt": 1793772066483,
-   "lastSeenAt": 1798187501073,
+   "lastSeenAt": 1798188394403,
    "lastScore": 62,
    "lastTier": "buy",
    "lastPrice": 60.0178429787762,
