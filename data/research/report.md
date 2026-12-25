@@ -1,8 +1,8 @@
 # Robinhood Chain — why coins pumped (3–10x)
-_Generated 2026-12-24 20:03 UTC from 220 coins._
+_Generated 2026-12-25 14:24 UTC from 220 coins._
 
 ## The base rate
-119 times a coin matched our rules — every setup found since research began, 0 new today (21+ days old, $5k–$25M, 50%+ off its high, tight base with lows holding). Charts loaded for 118 of 220 coins.
+119 times a coin matched our rules — every setup found since research began, 0 new today (21+ days old, $5k–$25M, 50%+ off its high, tight base with lows holding). Charts loaded for 115 of 220 coins.
 - **0 went 3–10x** within 30 days (our target)
 - 5 went past 10x (outliers — listed, not used to learn)
 - 23 never reached 3x
