@@ -6358,10 +6358,6 @@
   ],
   "0x7648f37c2314466726a28f7a5edbdb8dc7b3e23f": [
    [
-    1794466870144,
-    460
-   ],
-   [
     1794474969478,
     460
    ],
@@ -12996,67 +12992,58 @@
   }
  ],
  "lastDigest": "2026-10-17",
- "runs": 6755,
+ "runs": 6756,
  "lastRun": {
-  "at": "2026-12-27T06:46:42.985Z",
-  "scanned": 374,
-  "quickPass": 35,
-  "deepPass": 3,
+  "at": "2026-12-27T07:01:33.548Z",
+  "scanned": 261,
+  "quickPass": 32,
+  "deepPass": 0,
   "buy": 0,
   "watch": 0,
   "pump": 0,
   "ignition": 0,
-  "quality": 2,
-  "micro": 1,
-  "profileMiss": 1,
-  "regime": "risk-on",
+  "quality": 0,
+  "micro": 0,
+  "regime": "risk-off",
   "universe": 240,
   "watchlist": 50,
   "topCuts": {
-   "too few buyers 24h": 247,
-   "liquidity too thin": 233,
-   "almost no sellers (honeypot risk)": 215,
-   "younger than 21d": 134,
-   "mcap under min (dead)": 78,
-   "copycat ticker": 65,
-   "mcap over max": 28,
-   "already pumping": 24
+   "too few buyers 24h": 209,
+   "almost no sellers (honeypot risk)": 193,
+   "liquidity too thin": 159,
+   "younger than 21d": 63,
+   "mcap under min (dead)": 58,
+   "copycat ticker": 22,
+   "mcap over max": 8,
+   "flagged suspicious on GeckoTerminal": 6
   },
   "holderData": {
    "blockscout": 0,
    "cached": 0,
    "estimate": 0,
-   "none": 0,
-   "holdersJob": 11
+   "none": 0
   },
   "cacheHits": {
-   "info": 3,
-   "chart": 4
+   "info": 0,
+   "chart": 0
   },
   "ignitionSource": {
    "dexpaprika": 0,
    "gecko": 0
   },
   "http": {
-   "blockscout": {
-    "calls": 10,
-    "sec": 3,
-    "waitSec": 0,
-    "backoffSec": 0,
-    "r429": 0
-   },
    "geckoterminal": {
-    "calls": 53,
-    "sec": 15,
-    "waitSec": 283,
-    "backoffSec": 194,
-    "r429": 18
+    "calls": 39,
+    "sec": 6,
+    "waitSec": 134,
+    "backoffSec": 381,
+    "r429": 28
    }
   },
   "phases": {
-   "discover+lists": 223,
-   "paper+wallets": 19,
-   "deepChecks": 253,
+   "discover+lists": 501,
+   "paper+wallets": 20,
+   "deepChecks": 0,
    "pumps": 0,
    "ignition": 0
   },
@@ -13143,32 +13130,32 @@
    }
   },
   "eth": {
-   "price": 1575.83,
-   "h6": 0.10863212461567073,
-   "h24": 1.1191036903470675,
-   "d7": 1.8609732133622936,
+   "price": 1570.27,
+   "h6": -0.24458109928086058,
+   "h24": 0.7623252202593633,
+   "d7": 1.5015772055021248,
    "trend": "flat"
   },
   "httpErrors": {
    "api.geckoterminal.com": {
-    "count": 1,
+    "count": 4,
     "last": "HTTP 429"
    }
   },
   "outOfTime": true,
-  "seconds": 495,
+  "seconds": 521,
   "blockscout": {
    "key": true,
-   "calls": 10
+   "calls": 0
   },
   "quietBases": 15,
   "knownTickers": 315,
   "catalysts": 0,
   "wallets": {
-   "tracked": 6002,
+   "tracked": 6000,
    "smart": 6,
    "seeded": 0,
-   "tradePulls": 2
+   "tradePulls": 0
   }
  },
  "watchAlerts": {
@@ -13227,157 +13214,162 @@
   "0xd5f3879160bc7c32ebb4dc785f8a4f505888de68": {
    "pool": "0x8493982435e4273028008cd181c84c0d6a548f96792fdb5acddcbb6a8c82d305",
    "symbol": "QQQ",
-   "at": 1798354002985
+   "at": 1798354893548
   },
   "0x12f190a9f9d7d37a250758b26824b97ce941bf54": {
    "pool": "0x68beff3b4270ffbbb78a48d7670648909b9de6736456b0f450fee242e1d10a8b",
    "symbol": "AMZN",
-   "at": 1798354002985
+   "at": 1798354893548
   },
   "0xb0007d59fe4050a1636c2fa19038973d16481337": {
    "pool": "0x41e8c3ce4c5da156c67a7706b8970fe2341f344a205392c3e9e8da679b62f5ad",
    "symbol": "RYFT",
-   "at": 1798354002985
+   "at": 1798354893548
   },
   "0xc72b96e0e48ecd4dc75e1e45396e26300bc39681": {
    "pool": "0x7fb585f108d921de3b197cf7e26b5aebc96b035fec13f972b868e008ea062394",
    "symbol": "INTC",
-   "at": 1798354002985
+   "at": 1798354893548
   },
   "0xe93237c50d904957cf27e7b1133b510c669c2e74": {
    "pool": "0x18074ca08154f613c70444ef22793ff1875e9bdc92bab25a5ee0f39107c77258",
    "symbol": "MSFT",
-   "at": 1798354002985
+   "at": 1798354893548
   },
   "0x5ab3d4c385b400f3abb49e80de2faf6a88a7b691": {
    "pool": "0x77f0e97f94b742b7c2046efb6675eb9583a31b36316c8b7b070d0d04f11aa7b2",
    "symbol": "FLOCK",
-   "at": 1798354002985
+   "at": 1798354893548
   },
   "0x56910d4409f3a0c78c64dd8d0545ff0705389870": {
    "pool": "0xd29893ffac8b29ec4db2cfe0cdb3fe1377c028ff",
    "symbol": "Index",
-   "at": 1798354002985
+   "at": 1798354893548
   },
   "0x7fe995a80075df3dc8ae11a9b82c7fe4202cd87f": {
    "pool": "0x2b0d0183d017c58b924401ca8ac362f6e01f0e9e",
    "symbol": "HMM",
-   "at": 1798354002985
+   "at": 1798354893548
   },
   "0x6330d8c3178a418788df01a47479c0ce7ccf450b": {
    "pool": "0x6707aeac7d0e519b083219d27bb427364363183a",
    "symbol": "COIN",
-   "at": 1798354002985
+   "at": 1798354893548
   },
   "0x86923f96303d656e4aa86d9d42d1e57ad2023fdc": {
    "pool": "0xe6e17efdbdd916526293cf1b509171be4ffb04f47c4a5fe1a7367acdaa6ffd82",
    "symbol": "AMD",
-   "at": 1798354002985
+   "at": 1798354893548
   },
   "0x168661c52e5922288dfb2b3f323b6cf90eb21e18": {
    "pool": "0xa6975f4720a95aa9cdfa9b010a065b0e941534c93f9fa708104c08f0ac029ca0",
    "symbol": "STRATEGY",
-   "at": 1798354002985
+   "at": 1798354893548
   },
   "0xff080c8ce2e5feadaca0da81314ae59d232d4afd": {
    "pool": "0xc9dff44f8d08713e07daf8efab6f533cc182f7e2f2f29429a983ab6604b270b1",
    "symbol": "MU",
-   "at": 1798354002985
+   "at": 1798354893548
   },
   "0x07ebb29a38fbcb41563817e5e19f2cec619c90d2": {
    "pool": "0x06e308b77bdafd691d179645296ce8c40e33c6af4a879a913efc7eedc402581c",
    "symbol": "BUN",
-   "at": 1798354002985
+   "at": 1798354893548
   },
   "0x43b07d15ce533bec5476d70c22a78a1b2b662155": {
    "pool": "0xb40196272a6d2eb5edf6d93bc4dc39856ad95e0e",
    "symbol": "mrna",
-   "at": 1798354002985
+   "at": 1798354893548
   },
   "0x7dbf38976f6d3b9c529e7d9484a71898b409ee6a": {
    "pool": "0x6538e2c223ed70228114983afecbe5e69fe627e2fafdf367bdd6bdeff2ad391f",
    "symbol": "ZZZ",
-   "at": 1798354002985
+   "at": 1798354893548
   },
   "0x322f0929c4625ed5bad873c95208d54e1c003b2d": {
    "pool": "0x3ea70ce0b34473692549f97e630a1d82dc05cea94fa55f81b50f10c8c6d8186f",
    "symbol": "TSLA",
-   "at": 1798354002985
+   "at": 1798354893548
   },
   "0x45242320dbb855eea8fd36804c6487e10e97fcf9": {
    "pool": "0x237609918f330add285b8bc5f8f2922283d1c4c5",
    "symbol": "TENDIES",
-   "at": 1798354002985
+   "at": 1798354893548
   },
   "0xe83c85e1ead16fcfe85401e2b337fb4fb5b5cc96": {
    "pool": "0x0785dca2d20352f173f88dd63a0d052ce017a7ba729f5d2a78fdb77a535f7195",
    "symbol": "AUTONOMO",
-   "at": 1798354002985
+   "at": 1798354893548
   },
   "0x8650b622ba084ee0d570baa3c66da9f541761e18": {
    "pool": "0x01ab11ce086d348bd36564f650f5e7424294b6fe64158f148dea0bf5d7a58f93",
    "symbol": "BOB",
-   "at": 1798354002985
+   "at": 1798354893548
   },
   "0x6511c233790ec10f7d673c64dc82c3f941d57828": {
    "pool": "0xdb324dde34ef01debe23f8f8ab4bb6053154b5dea8646dec9d8ea65e414fad59",
    "symbol": "OAK",
-   "at": 1798354002985
+   "at": 1798354893548
   },
   "0x2e0847e8910a9732eb3fb1bb4b70a580adad4fe3": {
    "pool": "0x6d0f67069596c7ef9d1ce6981c1b6dbcd9a91b0c5393aebe9dd07c35e412df30",
    "symbol": "GOOGL",
-   "at": 1798354002985
+   "at": 1798354893548
   },
   "0xdafaa1ed0b9f5746a0cfa2be80371cf06a986977": {
    "pool": "0x3dde2e2ca95e3b2f1593796482e5871dd64919ddf844d306cd9af6a68b7a2b1f",
    "symbol": "UPOCH",
-   "at": 1798354002985
+   "at": 1798354893548
   },
   "0xc0d6457c16cc70d6790dd43521c899c87ce02f35": {
    "pool": "0x09b8de3ded768478376d98fbbe80d09ae8e6cd3c",
    "symbol": "META",
-   "at": 1798354002985
+   "at": 1798354893548
   },
   "0x500a02a20b0b0a3f3efccfc0559543f5743bd1c4": {
    "pool": "0x336ff94eba8a6ddc6b022e90fbe04cab9376fd68bab5b120810076a8555334c2",
    "symbol": "O",
-   "at": 1798354002985
+   "at": 1798354893548
   },
   "0xfe09fb328be1c286b4f597ed34764b7472ae72c5": {
    "pool": "0x9fc198dc34217e98cd95d0fb93641810182ae002226d2d9701b57680d552374c",
    "symbol": "OPENAIx1L",
-   "at": 1798354002985
+   "at": 1798354893548
   },
   "0x878fbde429e1b21522735ed9dcf25e752a119284": {
    "pool": "0x033ce00a47632145ae3eb147b8f58dcf57bf8f6de6bcd1045076ba6fdb93027f",
    "symbol": "AGENT CITY",
-   "at": 1798354002985
+   "at": 1798354893548
   },
   "0xdf0992e440dd0be65bd8439b609d6d4366bf1cb5": {
    "pool": "0x654e4143e82a5824445ade0824351c2a9acd95a8",
    "symbol": "CRCL",
-   "at": 1798354002985
+   "at": 1798354893548
   },
   "0x822cc93ffd030293e9842c30bbd678f530701867": {
    "pool": "0x1bad145c8f06444e0df81c28257cd20231bd1f16",
    "symbol": "BE",
-   "at": 1798354002985
+   "at": 1798354893548
   },
   "0x894e1ec2d74ffe5aef8dc8a9e84686accb964f2a": {
    "pool": "0xb8d9b6b622bb03dd06d95790553f327710a73d85d845a59fa9e652638ca96ae6",
    "symbol": "PLTR",
-   "at": 1798354002985
+   "at": 1798354893548
   },
   "0xfde368debe9e80f80785064a65719cec1f809dec": {
    "pool": "0xc7b8d8176ec8bd0658e4c2b6f8e269bcd7b1b444bc2b1e68b653e128481f6454",
    "symbol": "PEPONS",
-   "at": 1798354002985
+   "at": 1798354893548
   },
   "0x2eb2849cde7957b86d0dfd4b59e450a9f9d15559": {
    "pool": "0x42ce003822cbaa9eb94e9e07ef8d988e5a998ded86b189fd4f3e25b68f001d01",
    "symbol": "GH0ST",
-   "at": 1798354002985
+   "at": 1798354893548
+  },
+  "0x2fc7f9e2911f20b2c4660d2aef808aa91bddb3d3": {
+   "pool": "0xe6925f7bdedf22c2714c749d0ff208ce9e4bc1540938fa2b9ab2379486322edd",
+   "symbol": "Fly",
+   "at": 1798354893548
   },
   "0x5d6ef090a1461b11c9427ac319260122d1c61e18": {
    "pool": "0xc39187cec78a076c41a4085598b4cc05be2ed9b04a3443167471fa0fc4984188",
@@ -13387,11 +13379,6 @@
   "0xe934e36a439c94017b64a3fece66af12099abf50": {
    "pool": "0xd33c8fd38b06e989cdbd4dffdefab71c4bdd415b24964c8d69e38ff35b068f92",
    "symbol": "STONKBROKER",
-   "at": 1798354002985
-  },
-  "0x2fc7f9e2911f20b2c4660d2aef808aa91bddb3d3": {
-   "pool": "0xe6925f7bdedf22c2714c749d0ff208ce9e4bc1540938fa2b9ab2379486322edd",
-   "symbol": "Fly",
    "at": 1798354002985
   },
   "0xc465130ac047cc363d3839b4de1c8f35cf8ae9fd": {
@@ -13730,35 +13717,6 @@
   ]
  },
  "funnel24h": [
-  {
-   "t": 1798268644294,
-   "scanned": 354,
-   "quickPass": 40,
-   "deepPass": 7,
-   "reasons": {
-    "mcap over max": 29,
-    "younger than 21d": 118,
-    "liquidity too thin": 213,
-    "copycat ticker": 51,
-    "mcap under min (dead)": 76,
-    "flagged suspicious on GeckoTerminal": 5,
-    "already pumping": 19,
-    "quality lane: liquidity under $100k": 3,
-    "too few buyers 24h": 238,
-    "almost no sellers (honeypot risk)": 215,
-    "top wallet too big": 4,
-    "quality lane: only 20% off its high (want 50–90%)": 1,
-    "quality lane: only 3% off its high (want 50–90%)": 1,
-    "quality lane: only 21% off its high (want 50–90%)": 1,
-    "quality lane: only 29% off its high (want 50–90%)": 2,
-    "quality lane: under 5,000 holders": 3,
-    "no socials linked": 1,
-    "top 10 wallets too concentrated": 1,
-    "quality lane: 92% off its high — too broken (want 50–90%)": 2,
-    "quality lane: only 6% off its high (want 50–90%)": 1,
-    "too few holders": 1
-   }
-  },
   {
    "t": 1798269388600,
    "scanned": 366,
@@ -16468,6 +16426,24 @@
     "quality lane: only 27% off its high (want 50–90%)": 1,
     "quality lane: only 21% off its high (want 50–90%)": 1
    }
+  },
+  {
+   "t": 1798354893548,
+   "scanned": 261,
+   "quickPass": 32,
+   "deepPass": 0,
+   "reasons": {
+    "liquidity too thin": 159,
+    "younger than 21d": 63,
+    "already pumping": 5,
+    "mcap over max": 8,
+    "flagged suspicious on GeckoTerminal": 6,
+    "quality lane: liquidity under $100k": 3,
+    "copycat ticker": 22,
+    "mcap under min (dead)": 58,
+    "too few buyers 24h": 209,
+    "almost no sellers (honeypot risk)": 193
+   }
   }
  ],
  "universe": {
@@ -19167,27 +19143,6 @@
     "devPct": 0,
     "categories": [],
     "description": "Worlds First Gas-efficient High-density Fully onchain Smart-contract Transformer $GH0ST supports research into affordable on-chain AI. We’ve already burned 15.36 billion gas deploying 500 contracts. Trading fees received funds the project"
-   }
-  },
-  "0x894e1ec2d74ffe5aef8dc8a9e84686accb964f2a": {
-   "at": 1798347685763,
-   "info": {
-    "holders": 41463,
-    "top10PctRaw": 80.1898,
-    "twitter": "RobinhoodApp",
-    "telegram": null,
-    "websites": [
-     "https://robinhood.com/us/en"
-    ],
-    "discord": null,
-    "gtScore": 44.800000000000004,
-    "isHoneypot": "unknown",
-    "devAddress": null,
-    "devPct": null,
-    "categories": [
-     "Robinhood Tokenized Securities"
-    ],
-    "description": ""
    }
   },
   "0x8650b622ba084ee0d570baa3c66da9f541761e18": {
@@ -30928,7 +30883,7 @@
    "pool": "0xdb324dde34ef01debe23f8f8ab4bb6053154b5dea8646dec9d8ea65e414fad59",
    "peakX": 1.2418880260370286,
    "lowX": 0.6224371733879153,
-   "lastX": 0.7584686249938252,
+   "lastX": 0.7402483582371542,
    "outcome": null
   },
   {
@@ -31033,7 +30988,7 @@
    },
    "peakX": 1.1256982651397829,
    "lowX": 0.897819721911792,
-   "lastX": 1.097042160432254,
+   "lastX": 1.0974400417265229,
    "outcome": null
   },
   {
@@ -31310,7 +31265,7 @@
    "pool": "0xbfeb2e8adc8ad18878cb4c625e24030b9671e44d",
    "peakX": 1.090604373585845,
    "lowX": 0.8991376586931716,
-   "lastX": 1.0628416292592522,
+   "lastX": 1.0632271065164671,
    "outcome": null
   },
   {
@@ -31460,7 +31415,7 @@
    },
    "peakX": 1.269175549020212,
    "lowX": 0.6361137435120432,
-   "lastX": 0.7751341613405981,
+   "lastX": 0.7565135477431021,
    "outcome": null
   },
   {
@@ -32073,17 +32028,13 @@
   "0x60029cc495c0e8e507b82b3f2c34cdd8105cf224": 1798345897960
  },
  "eth": {
-  "price": 1575.83,
-  "h6": 0.10863212461567073,
-  "h24": 1.1191036903470675,
-  "d7": 1.8609732133622936,
+  "price": 1570.27,
+  "h6": -0.24458109928086058,
+  "h24": 0.7623252202593633,
+  "d7": 1.5015772055021248,
   "trend": "flat"
  },
  "ethHistory": [
-  [
-   1797490875721,
-   1407.25
-  ],
   [
    1797493770003,
    1407.66
@@ -33575,6 +33526,10 @@
   [
    1798353086130,
    1575.83
+  ],
+  [
+   1798354893548,
+   1570.27
   ]
  ],
  "called": {
