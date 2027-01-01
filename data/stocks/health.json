@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T03:34:58Z",
+ "updated": "2027-01-01T03:42:06Z",
  "error": null,
  "stages": {
   "macro": {
@@ -8,7 +8,7 @@
   },
   "universe": {
    "ok": true,
-   "sec": 464
+   "sec": 340
   },
   "prices": {
    "ok": true,
@@ -16,15 +16,15 @@
   },
   "fundamentals": {
    "ok": true,
-   "sec": 23
+   "sec": 20
   },
   "insiders": {
    "ok": true,
-   "sec": 45
+   "sec": 36
   },
   "scores": {
    "ok": true,
-   "sec": 107
+   "sec": 106
   },
   "etfs": {
    "ok": true,
@@ -44,14 +44,14 @@
   },
   "alerts": {
    "ok": true,
-   "sec": 0
+   "sec": 1
   },
   "options": {
    "ok": true,
    "sec": 10
   }
  },
- "minutes": 34.7,
+ "minutes": 32.4,
  "providers": {
   "sec_edgar": {
    "name": "SEC EDGAR (submissions, XBRL company facts, Form 4, 13F, 8-K)",
@@ -63,10 +63,10 @@
    "limits": "10 requests/second, must send an identifying User-Agent",
    "licensing": "public domain US government data",
    "status": "degraded",
-   "calls": 1560,
-   "errors": 61,
-   "last_error": "403 https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/form.20261225.idx <?xml version=\"1.0\" encoding=\"UTF-8\"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>8WV0HE",
-   "checked": "2026-12-31T03:34:58Z"
+   "calls": 1129,
+   "errors": 57,
+   "last_error": "403 https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/form.20261225.idx <?xml version=\"1.0\" encoding=\"UTF-8\"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>2BYP9P",
+   "checked": "2027-01-01T03:42:06Z"
   },
   "yahoo": {
    "name": "Yahoo Finance chart API",
@@ -78,10 +78,10 @@
    "limits": "unpublished; throttled to ~3/s",
    "licensing": "personal research use only; not licensed real-time data; may change without notice",
    "status": "degraded",
-   "calls": 4343,
+   "calls": 4339,
    "errors": 113,
    "last_error": null,
-   "checked": "2026-12-31T03:34:58Z"
+   "checked": "2027-01-01T03:42:06Z"
   },
   "fred": {
    "name": "FRED (St. Louis Fed)",
@@ -96,7 +96,7 @@
    "calls": 14,
    "errors": 0,
    "last_error": null,
-   "checked": "2026-12-31T03:34:58Z"
+   "checked": "2027-01-01T03:42:06Z"
   },
   "bank_of_canada": {
    "name": "Bank of Canada Valet API",
@@ -111,7 +111,7 @@
    "calls": 1,
    "errors": 0,
    "last_error": null,
-   "checked": "2026-12-31T03:34:58Z"
+   "checked": "2027-01-01T03:42:06Z"
   },
   "openfigi": {
    "name": "OpenFIGI mapping",
@@ -123,7 +123,7 @@
    "limits": "25 requests/min keyless",
    "licensing": "open",
    "status": "not used this run",
-   "checked": "2026-12-31T03:34:58Z"
+   "checked": "2027-01-01T03:42:06Z"
   },
   "google_news": {
    "name": "Google News RSS (discovery only)",
@@ -135,7 +135,7 @@
    "limits": "throttled",
    "licensing": "headlines and links only; articles are not copied",
    "status": "not used this run",
-   "checked": "2026-12-31T03:34:58Z"
+   "checked": "2027-01-01T03:42:06Z"
   },
   "sedar_plus": {
    "name": "SEDAR+ (Canadian filings)",
@@ -182,7 +182,7 @@
    "errors": 0,
    "retries": 0,
    "r429": 0,
-   "seconds": 2.3,
+   "seconds": 1.3,
    "cache_hits": 0,
    "last_error": null,
    "consecutive_fail": 0
@@ -199,12 +199,12 @@
    "consecutive_fail": 0
   },
   "query1.finance.yahoo.com": {
-   "calls": 4343,
-   "ok": 4230,
+   "calls": 4339,
+   "ok": 4226,
    "errors": 113,
    "retries": 0,
    "r429": 0,
-   "seconds": 288.5,
+   "seconds": 301.9,
    "cache_hits": 0,
    "last_error": null,
    "consecutive_fail": 0
@@ -215,29 +215,29 @@
    "errors": 1,
    "retries": 5,
    "r429": 0,
-   "seconds": 150.3,
+   "seconds": 150.4,
    "cache_hits": 0,
    "last_error": "0 https://api.nasdaq.com/api/screener/stocks?tableonly=true&limit=25&download=true The read operation timed out",
    "consecutive_fail": 1
   },
   "www.sec.gov": {
-   "calls": 221,
-   "ok": 209,
-   "errors": 6,
-   "retries": 6,
+   "calls": 188,
+   "ok": 182,
+   "errors": 3,
+   "retries": 3,
    "r429": 0,
-   "seconds": 26.8,
-   "cache_hits": 2,
-   "last_error": "403 https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/form.20261225.idx <?xml version=\"1.0\" encoding=\"UTF-8\"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>8WV0HE",
+   "seconds": 13.3,
+   "cache_hits": 5,
+   "last_error": "403 https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/form.20261225.idx <?xml version=\"1.0\" encoding=\"UTF-8\"?> <Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>2BYP9P",
    "consecutive_fail": 0
   },
   "data.sec.gov": {
-   "calls": 1339,
-   "ok": 1284,
-   "errors": 55,
+   "calls": 941,
+   "ok": 887,
+   "errors": 54,
    "retries": 0,
    "r429": 0,
-   "seconds": 271.0,
+   "seconds": 114.8,
    "cache_hits": 0,
    "last_error": null,
    "consecutive_fail": 0
@@ -250,9 +250,9 @@
    "r429": 0,
    "seconds": 0.6,
    "cache_hits": 0,
-   "last_error": "403 https://cdn.cboe.com/api/global/delayed_quotes/options/MGM.json <!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"n",
+   "last_error": "403 https://cdn.cboe.com/api/global/delayed_quotes/options/INSW.json <!DOCTYPE html> <!--[if lt IE 7]> <html class=\"no-js ie6 oldie\" lang=\"en-US\"> <![endif]--> <!--[if IE 7]> <html class=\"n",
    "consecutive_fail": 5
   }
  },
- "scored": 3194
+ "scored": 3184
 }

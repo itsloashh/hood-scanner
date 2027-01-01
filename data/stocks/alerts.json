@@ -10927,7 +10927,12 @@
   "ins:SEC1574085:2026-12-15": "2026-12-29T04:55:17Z",
   "ins:SEC1509470:2026-11-16": "2026-12-29T04:55:17Z",
   "ins:SEC1514281:2026-12-29": "2026-12-31T20:30:59Z",
-  "ins:SEC1376339:2026-12-29": "2026-12-31T20:30:59Z"
+  "ins:SEC1376339:2026-12-29": "2026-12-31T20:30:59Z",
+  "opp:SEC1023024:Developing opportunity": "2027-01-01T03:41:56Z",
+  "opp:SEC913241:Developing opportunity": "2027-01-01T03:41:56Z",
+  "opp:SEC1035002:Developing opportunity": "2027-01-01T03:41:56Z",
+  "catalyst:SEC1145197:1.01:2026-12-29": "2027-01-01T03:41:56Z",
+  "ins:SEC23194:2026-12-31": "2027-01-01T03:41:56Z"
  },
  "log": [
   {
@@ -12938,6 +12943,56 @@
    "score": null,
    "deduplication_key": "ins:SEC1376339:2026-12-29",
    "created_at": "2026-12-31T20:30:59Z",
+   "delivery_status": "sent"
+  },
+  {
+   "alert_id": "opportunity:opp:SEC1023024:Developing opportunity",
+   "security_id": "SEC1023024",
+   "alert_type": "opportunity",
+   "trigger_event": "score 75.0 (Developing opportunity)",
+   "score": 75.0,
+   "deduplication_key": "opp:SEC1023024:Developing opportunity",
+   "created_at": "2027-01-01T03:41:56Z",
+   "delivery_status": "sent"
+  },
+  {
+   "alert_id": "opportunity:opp:SEC913241:Developing opportunity",
+   "security_id": "SEC913241",
+   "alert_type": "opportunity",
+   "trigger_event": "score 73.6 (Developing opportunity)",
+   "score": 73.6,
+   "deduplication_key": "opp:SEC913241:Developing opportunity",
+   "created_at": "2027-01-01T03:41:56Z",
+   "delivery_status": "sent"
+  },
+  {
+   "alert_id": "opportunity:opp:SEC1035002:Developing opportunity",
+   "security_id": "SEC1035002",
+   "alert_type": "opportunity",
+   "trigger_event": "score 73.4 (Developing opportunity)",
+   "score": 73.4,
+   "deduplication_key": "opp:SEC1035002:Developing opportunity",
+   "created_at": "2027-01-01T03:41:56Z",
+   "delivery_status": "sent"
+  },
+  {
+   "alert_id": "catalyst:catalyst:SEC1145197:1.01:2026-12-29",
+   "security_id": "SEC1145197",
+   "alert_type": "catalyst",
+   "trigger_event": "8-K 1.01",
+   "score": 69.2,
+   "deduplication_key": "catalyst:SEC1145197:1.01:2026-12-29",
+   "created_at": "2027-01-01T03:41:56Z",
+   "delivery_status": "sent"
+  },
+  {
+   "alert_id": "insider:ins:SEC23194:2026-12-31",
+   "security_id": "SEC23194",
+   "alert_type": "insider",
+   "trigger_event": "Form 4 open-market purchase",
+   "score": 44.7,
+   "deduplication_key": "ins:SEC23194:2026-12-31",
+   "created_at": "2027-01-01T03:41:56Z",
    "delivery_status": "sent"
   }
  ]
